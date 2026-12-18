@@ -1,0 +1,1874 @@
+<?xml version='1.0' encoding='utf-8'?>
+<treebank version="1.5" format="aldt" xml:lang="grc">
+  <documents>
+    <document id="347" language="Greek" is_of_type="Literary" TLG_author="540" TLG_text="24" hidden_from_public="0" source_text="Perseus" source_link="https://github.com/PerseusDL/canonical-greekLit" source_license="CC BY-SA 4.0" authorName="Lysias" textName="Ὑπὲρ τοῦ ἀδυνάτου" category="Oratory" startdate="-500" enddate="-301" TM_authorWork="6441" languageVariety="Attic">
+      <annotator name="Louis Verreth" role="annotation" />
+      <annotator name="Toon Van Hal" role="review" />
+      <annotator name="Alek Keersmaekers" role="automatic prediction and review" />
+    </document>
+  </documents>
+  <sentence id="149860" document_id="347">
+    <word id="1" glaux_id="102475975" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="3" />
+    <word id="2" glaux_id="102475976" form="πολλοῦ" lemma="πολύς" postag="a-s---ng-" relation="OBJ" head="3" />
+    <word id="3" glaux_id="102475977" form="δέω" lemma="δέω" postag="v1spia---" relation="PRED" head="0" />
+    <word id="4" glaux_id="102475978" form="χάριν" lemma="χάρις" postag="n-s---fa-" relation="OBJ" head="5" />
+    <word id="5" glaux_id="102475979" form="ἔχειν" lemma="ἔχω" postag="v--pna---" relation="OBJ" head="3" />
+    <word id="6" glaux_id="102475980" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102475981" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="8" />
+    <word id="8" glaux_id="102475982" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="3" />
+    <word id="9" glaux_id="102475983" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102475984" form="τῷ" lemma="ὁ" postag="l-s---md-" relation="ATR" head="11" />
+    <word id="11" glaux_id="102475985" form="κατηγόρῳ" lemma="κατήγορος" postag="a-s---md-" relation="OBJ" head="5" />
+    <word id="12" glaux_id="102475986" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="13" glaux_id="102475987" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="3" />
+    <word id="14" glaux_id="102475988" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="ADV" head="15" />
+    <word id="15" glaux_id="102475989" form="παρεσκεύασε" lemma="παρασκευάζω" postag="v3saia---" relation="ADV" head="13" />
+    <word id="16" glaux_id="102475990" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102475991" form="ἀγῶνα" lemma="ἀγών" postag="n-s---ma-" relation="OBJ" head="15" />
+    <word id="18" glaux_id="102475992" form="τουτονί" lemma="οὗτος" postag="p-s---ma-" relation="ATR" head="17" />
+    <word id="19" glaux_id="102475993" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149861" document_id="347">
+    <word id="1" glaux_id="102475994" form="πρότερον" lemma="πρότερος" postag="d-------c" relation="ADV" head="4" />
+    <word id="2" glaux_id="102475995" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="4" />
+    <word id="3" glaux_id="102475996" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="4" />
+    <word id="4" glaux_id="102475997" form="ἔχων" lemma="ἔχω" postag="v-sppamn-" relation="ADV" head="16" />
+    <word id="5" glaux_id="102475998" form="πρόφασιν" lemma="πρόφασις" postag="n-s---fa-" relation="OBJ" head="4" />
+    <word id="6" glaux_id="102475999" form="ἐφ’" lemma="ἐπί" postag="r--------" relation="AuxP" head="11" />
+    <word id="7" glaux_id="102476000" form="ἧς" lemma="ὅς" postag="p-s---fg-" relation="ADV" head="6" />
+    <word id="8" glaux_id="102476001" form="τοῦ" lemma="ὁ" postag="l-s---mg-" relation="ATR" head="9" />
+    <word id="9" glaux_id="102476002" form="βίου" lemma="βίος" postag="n-s---mg-" relation="ATR" head="10" />
+    <word id="10" glaux_id="102476003" form="λόγον" lemma="λόγος" postag="n-s---ma-" relation="OBJ" head="11" />
+    <word id="11" glaux_id="102476004" form="δοίην" lemma="δίδωμι" postag="v1saoa---" relation="ATR" head="5" />
+    <word id="12" glaux_id="102476005" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="13" glaux_id="102476006" form="νυνὶ" lemma="νυνί" postag="d--------" relation="ADV" head="16" />
+    <word id="14" glaux_id="102476007" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="16" />
+    <word id="15" glaux_id="102476008" form="τοῦτον" lemma="οὗτος" postag="p-s---ma-" relation="ADV" head="14" />
+    <word id="16" glaux_id="102476009" form="εἴληφα" lemma="λαμβάνω" postag="v1sria---" relation="PRED" head="0" />
+    <word id="17" glaux_id="102476010" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149862" document_id="347">
+    <word id="1" glaux_id="102476011" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="2" />
+    <word id="2" glaux_id="102476012" form="πειράσομαι" lemma="πειράω" postag="v1sfim---" relation="PRED" head="0" />
+    <word id="3" glaux_id="102476013" form="τῷ" lemma="ὁ" postag="l-s---md-" relation="ATR" head="4" />
+    <word id="4" glaux_id="102476014" form="λόγῳ" lemma="λόγος" postag="n-s---md-" relation="ADV" head="7" />
+    <word id="5" glaux_id="102476015" form="τοῦτον" lemma="οὗτος" postag="p-s---ma-" relation="SBJ" head="8" />
+    <word id="6" glaux_id="102476016" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="11" />
+    <word id="7" glaux_id="102476017" form="ἐπιδεῖξαι" lemma="ἐπιδείκνυμι" postag="v--ana---" relation="OBJ" head="2" />
+    <word id="8" glaux_id="102476018" form="ψευδόμενον" lemma="ψεύδω" postag="v-sppmma-" relation="OBJ_CO" head="11" />
+    <word id="9" glaux_id="102476019" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102476020" form="ἐμαυτὸν" lemma="ἐμαυτοῦ" postag="p1s---ma-" relation="SBJ" head="12" />
+    <word id="11" glaux_id="102476021" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="7" />
+    <word id="12" glaux_id="102476022" form="βεβιωκότα" lemma="βιόω" postag="v-srpama-" relation="OBJ_CO" head="11" />
+    <word id="13" glaux_id="102476023" form="μέχρι" lemma="μέχρι" postag="r--------" relation="AuxP" head="12" />
+    <word id="14" glaux_id="102476024" form="τῆσδε" lemma="ὅδε" postag="p-s---fg-" relation="ATR" head="16" />
+    <word id="15" glaux_id="102476025" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102476026" form="ἡμέρας" lemma="ἡμέρα" postag="n-s---fg-" relation="ADV" head="13" />
+    <word id="17" glaux_id="102476027" form="ἐπαίνου" lemma="ἔπαινος" postag="n-s---mg-" relation="ADV" head="19" />
+    <word id="18" glaux_id="102476028" form="μᾶλλον" lemma="μάλα" postag="d-------c" relation="ADV" head="19" />
+    <word id="19" glaux_id="102476029" form="ἄξιον" lemma="ἄξιος" postag="a-s---ma-" relation="ADV" head="12" />
+    <word id="20" glaux_id="102476030" form="ἤ" lemma="ἤ" postag="c--------" relation="AuxC" head="18" />
+    <word id="21" glaux_id="102476031" form="φθόνου" lemma="φθόνος" postag="n-s---mg-" relation="ADV" head="20" />
+    <word id="22" glaux_id="102476032" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149863" document_id="347">
+    <word id="1" glaux_id="102476033" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="6" />
+    <word id="2" glaux_id="102476034" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="6" />
+    <word id="3" glaux_id="102476035" form="οὐδὲν" lemma="οὐδείς" postag="p-s---na-" relation="ADV" head="1" />
+    <word id="4" glaux_id="102476036" form="ἄλλο" lemma="ἄλλος" postag="p-s---na-" relation="ATR" head="3" />
+    <word id="5" glaux_id="102476037" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="6" />
+    <word id="6" glaux_id="102476038" form="δοκεῖ" lemma="δοκέω" postag="v3spia---" relation="PRED" head="0" />
+    <word id="7" glaux_id="102476039" form="παρασκευάσαι" lemma="παρασκευάζω" postag="v--ana---" relation="OBJ" head="6" />
+    <word id="8" glaux_id="102476040" form="τόνδε" lemma="ὅδε" postag="p-s---ma-" relation="ATR" head="11" />
+    <word id="9" glaux_id="102476041" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="ADV" head="7" />
+    <word id="10" glaux_id="102476042" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="11" />
+    <word id="11" glaux_id="102476043" form="κίνδυνον" lemma="κίνδυνος" postag="n-s---ma-" relation="OBJ" head="7" />
+    <word id="12" glaux_id="102476044" form="οὗτος" lemma="οὗτος" postag="p-s---mn-" relation="SBJ" head="6" />
+    <word id="13" glaux_id="102476045" form="ἢ" lemma="ἤ" postag="c--------" relation="AuxC" head="4" />
+    <word id="14" glaux_id="102476046" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="13" />
+    <word id="15" glaux_id="102476047" form="φθόνον" lemma="φθόνος" postag="n-s---ma-" relation="ADV" head="14" />
+    <word id="16" glaux_id="102476048" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149864" document_id="347">
+    <word id="1" glaux_id="102476049" form="καίτοι" lemma="καίτοι" postag="g--------" relation="AuxY" head="16" />
+    <word id="2" glaux_id="102476050" form="ὅστις" lemma="ὅστις" postag="p-s---mn-" relation="SBJ" head="4" />
+    <word id="3" glaux_id="102476051" form="τούτοις" lemma="οὗτος" postag="p-p---md-" relation="OBJ" head="4" />
+    <word id="4" glaux_id="102476052" form="φθονεῖ" lemma="φθονέω" postag="v3spia---" relation="ATR" head="14" />
+    <word id="5" glaux_id="102476053" form="οὓς" lemma="ὅς" postag="p-p---ma-" relation="OBJ" head="8" />
+    <word id="6" glaux_id="102476054" form="οἱ" lemma="ὁ" postag="l-p---mn-" relation="ATR" head="7" />
+    <word id="7" glaux_id="102476055" form="ἄλλοι" lemma="ἄλλος" postag="p-p---mn-" relation="SBJ" head="8" />
+    <word id="8" glaux_id="102476056" form="ἐλεοῦσι" lemma="ἐλεέω" postag="v3ppia---" relation="ATR" head="3" />
+    <word id="9" glaux_id="102476057" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102476058" form="τίνος" lemma="τίς" postag="p-s---cg-" relation="ATR" head="17" />
+    <word id="11" glaux_id="102476059" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="15" />
+    <word id="12" glaux_id="102476060" form="ὑμῖν" lemma="σύ" postag="p2p---cd-" relation="OBJ" head="16" />
+    <word id="13" glaux_id="102476061" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="14" />
+    <word id="14" glaux_id="102476062" form="τοιοῦτος" lemma="τοιοῦτος" postag="p-s---mn-" relation="SBJ" head="16" />
+    <word id="15" glaux_id="102476063" form="ἀποσχέσθαι" lemma="ἀπέχω" postag="v--anm---" relation="OBJ" head="16" />
+    <word id="16" glaux_id="102476064" form="δοκεῖ" lemma="δοκέω" postag="v3spia---" relation="PRED" head="0" />
+    <word id="17" glaux_id="102476065" form="πονηρίας" lemma="πονηρία" postag="n-s---fg-" relation="OBJ" head="15" />
+    <word id="18" glaux_id="102476066" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149865" document_id="347">
+    <word id="1" glaux_id="102476067" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="10" />
+    <word id="2" glaux_id="102476068" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="10" />
+    <word id="3" glaux_id="102476069" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="10" />
+    <word id="4" glaux_id="102476070" form="ἕνεκα" lemma="ἕνεκα" postag="r--------" relation="AuxP" head="7" />
+    <word id="5" glaux_id="102476071" form="χρημάτων" lemma="χρῆμα" postag="n-p---ng-" relation="ADV" head="4" />
+    <word id="6" glaux_id="102476072" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="7" />
+    <word id="7" glaux_id="102476073" form="συκοφαντεῖ" lemma="συκοφαντέω" postag="v3spia---" relation="ADV" head="1" />
+    <word id="8" glaux_id="102476074" form="—" lemma="—" postag="u--------" relation="AuxG" head="0" />
+    <word id="9" glaux_id="102476075" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="10" glaux_id="1000017709" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149866" document_id="347">
+    <word id="1" glaux_id="102476076" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="9" />
+    <word id="2" glaux_id="102476077" form="δ’" lemma="δέ" postag="b--------" relation="AuxY" head="9" />
+    <word id="3" glaux_id="102476078" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="7" />
+    <word id="4" glaux_id="102476079" form="ἐχθρὸν" lemma="ἐχθρός" postag="a-s---ma-" relation="OBJ" head="11" />
+    <word id="5" glaux_id="102476080" form="ἑαυτοῦ" lemma="ἑαυτοῦ" postag="p-s---mg-" relation="ATR" head="4" />
+    <word id="6" glaux_id="102476081" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="7" />
+    <word id="7" glaux_id="102476082" form="τιμωρεῖται" lemma="τιμωρέω" postag="v3spim---" relation="ADV" head="1" />
+    <word id="8" glaux_id="102476083" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="9" glaux_id="102476084" form="ψεύδεται" lemma="ψεύδω" postag="v3spim---" relation="PRED" head="0" />
+    <word id="10" glaux_id="102476085" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="11" glaux_id="1000017710" form="E" lemma="E" postag="z--------" relation="ADV" head="3" artificial="elliptic" />
+  </sentence>
+  <sentence id="149867" document_id="347">
+    <word id="1" glaux_id="102476086" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="13" />
+    <word id="2" glaux_id="102476087" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="13" />
+    <word id="3" glaux_id="102476088" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="4" />
+    <word id="4" glaux_id="102476089" form="πονηρίαν" lemma="πονηρία" postag="n-s---fa-" relation="ADV" head="1" />
+    <word id="5" glaux_id="102476090" form="αὐτοῦ" lemma="αὐτός" postag="p-s---mg-" relation="ATR" head="4" />
+    <word id="6" glaux_id="102476091" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="8" />
+    <word id="7" glaux_id="102476092" form="-τε" lemma="τε" postag="b--------" relation="AuxY" head="10" />
+    <word id="8" glaux_id="102476093" form="φίλῳ" lemma="φίλος" postag="a-s---md-" relation="OCOMP_CO" head="10" />
+    <word id="9" glaux_id="102476094" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="11" />
+    <word id="10" glaux_id="102476095" form="-τε" lemma="τε" postag="b--------" relation="COORD" head="13" />
+    <word id="11" glaux_id="102476096" form="ἐχθρῷ" lemma="ἐχθρός" postag="a-s---md-" relation="OCOMP_CO" head="10" />
+    <word id="12" glaux_id="102476097" form="πώποτε" lemma="πώποτε" postag="d--------" relation="ADV" head="13" />
+    <word id="13" glaux_id="102476098" form="ἐχρησάμην" lemma="χράω" postag="v1saim---" relation="PRED" head="0" />
+    <word id="14" glaux_id="102476099" form="αὐτῷ" lemma="αὐτός" postag="p-s---md-" relation="OBJ" head="13" />
+    <word id="15" glaux_id="102476100" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149868" document_id="347">
+    <word id="1" glaux_id="102476101" form="ἤδη" lemma="ἤδη" postag="d--------" relation="ADV" head="8" />
+    <word id="2" glaux_id="102476102" form="τοίνυν" lemma="τοίνυν" postag="g--------" relation="AuxY" head="8" />
+    <word id="3" glaux_id="102476103" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="4" glaux_id="102476104" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="5" />
+    <word id="5" glaux_id="102476105" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="8" />
+    <word id="6" glaux_id="102476106" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102476107" form="δῆλός" lemma="δῆλος" postag="a-s---mn-" relation="PNOM" head="8" />
+    <word id="8" glaux_id="102476108" form="ἐστι" lemma="εἰμί" postag="v3spia---" relation="PRED" head="0" />
+    <word id="9" glaux_id="102476109" form="φθονῶν" lemma="φθονέω" postag="v-sppamn-" relation="ADV" head="7" />
+    <word id="10" glaux_id="102476110" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="11" glaux_id="102476111" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="8" />
+    <word id="12" glaux_id="102476112" form="τοιαύτῃ" lemma="τοιοῦτος" postag="p-s---fd-" relation="ATR" head="14" />
+    <word id="13" glaux_id="102476113" form="κεχρημένος" lemma="χράω" postag="v-srpmmn-" relation="ADV" head="17" />
+    <word id="14" glaux_id="102476114" form="συμφορᾷ" lemma="συμφορά" postag="n-s---fd-" relation="OBJ" head="13" />
+    <word id="15" glaux_id="102476115" form="τούτου" lemma="οὗτος" postag="p-s---mg-" relation="ADV" head="16" />
+    <word id="16" glaux_id="102476116" form="βελτίων" lemma="ἀγαθός" postag="a-s---mnc" relation="ATR" head="18" />
+    <word id="17" glaux_id="102476117" form="εἰμὶ" lemma="εἰμί" postag="v1spia---" relation="ADV" head="11" />
+    <word id="18" glaux_id="102476118" form="πολίτης" lemma="πολίτης" postag="n-s---mn-" relation="PNOM" head="17" />
+    <word id="19" glaux_id="102476119" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149869" document_id="347">
+    <word id="1" glaux_id="102476120" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="3" />
+    <word id="2" glaux_id="102476121" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="3" />
+    <word id="3" glaux_id="102476122" form="οἶμαι" lemma="οἴομαι" postag="v1spim---" relation="PRED" head="0" />
+    <word id="4" glaux_id="102476123" form="δεῖν" lemma="δέω" postag="v--pna---" relation="OBJ" head="3" />
+    <word id="5" glaux_id="102476124" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="6" glaux_id="102476125" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="7" />
+    <word id="7" glaux_id="102476126" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="3" />
+    <word id="8" glaux_id="102476127" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="9" glaux_id="102476128" form="τὰ" lemma="ὁ" postag="l-p---na-" relation="ATR" head="12" />
+    <word id="10" glaux_id="102476129" form="τοῦ" lemma="ὁ" postag="l-s---ng-" relation="ATR" head="11" />
+    <word id="11" glaux_id="102476130" form="σώματος" lemma="σῶμα" postag="n-s---ng-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102476131" form="δυστυχήματα" lemma="δυστύχημα" postag="n-p---na-" relation="OBJ" head="17" />
+    <word id="13" glaux_id="102476132" form="τοῖς" lemma="ὁ" postag="l-p---nd-" relation="ATR" head="16" />
+    <word id="14" glaux_id="102476133" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="15" />
+    <word id="15" glaux_id="102476134" form="ψυχῆς" lemma="ψυχή" postag="n-s---fg-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102476135" form="ἐπιτηδεύμασιν" lemma="ἐπιτήδευμα" postag="n-p---nd-" relation="ADV" head="17" />
+    <word id="17" glaux_id="102476136" form="ἰᾶσθαι" lemma="ἰάομαι" postag="v--pnm---" relation="SBJ" head="4" />
+    <word id="18" glaux_id="102476137" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102476138" form="καλῶς" lemma="καλός" postag="d--------" relation="ADV" head="17" />
+    <word id="20" glaux_id="102476139" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149870" document_id="347">
+    <word id="1" glaux_id="102476140" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="19" />
+    <word id="2" glaux_id="102476141" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="19" />
+    <word id="3" glaux_id="102476142" form="ἐξ" lemma="ἐκ" postag="r--------" relation="AuxP" head="11" />
+    <word id="4" glaux_id="102476143" form="ἴσου" lemma="ἴσος" postag="a-s---ng-" relation="ADV" head="3" />
+    <word id="5" glaux_id="102476144" form="τῇ" lemma="ὁ" postag="l-s---fd-" relation="ATR" head="6" />
+    <word id="6" glaux_id="102476145" form="συμφορᾷ" lemma="συμφορά" postag="n-s---fd-" relation="ADV" head="4" />
+    <word id="7" glaux_id="102476146" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="11" />
+    <word id="8" glaux_id="102476147" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="9" />
+    <word id="9" glaux_id="102476148" form="διάνοιαν" lemma="διάνοια" postag="n-s---fa-" relation="OBJ" head="10" />
+    <word id="10" glaux_id="102476149" form="ἕξω" lemma="ἔχω" postag="v1sfia---" relation="ADV_CO" head="11" />
+    <word id="11" glaux_id="102476150" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="1" />
+    <word id="12" glaux_id="102476151" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="14" />
+    <word id="13" glaux_id="102476152" form="ἄλλον" lemma="ἄλλος" postag="p-s---ma-" relation="ATR" head="14" />
+    <word id="14" glaux_id="102476153" form="βίον" lemma="βίος" postag="n-s---ma-" relation="OBJ" head="15" />
+    <word id="15" glaux_id="102476154" form="διάξω" lemma="διάγω" postag="v1sfia---" relation="ADV_CO" head="11" />
+    <word id="16" glaux_id="102476155" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="17" glaux_id="102476156" form="τί" lemma="τίς" postag="p-s---na-" relation="ADV" head="19" />
+    <word id="18" glaux_id="102476157" form="τούτου" lemma="οὗτος" postag="p-s---mg-" relation="OBJ" head="19" />
+    <word id="19" glaux_id="102476158" form="διοίσω" lemma="διαφέρω" postag="v1sfia---" relation="PRED" head="0" />
+    <word id="20" glaux_id="102476159" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149871" document_id="347">
+    <word id="1" glaux_id="102476160" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="7" />
+    <word id="2" glaux_id="102476161" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="7" />
+    <word id="3" glaux_id="102476162" form="οὖν" lemma="οὖν" postag="g--------" relation="AuxY" head="7" />
+    <word id="4" glaux_id="102476163" form="τούτων" lemma="οὗτος" postag="p-p---ng-" relation="ADV" head="1" />
+    <word id="5" glaux_id="102476164" form="τοσαῦτά" lemma="τοσοῦτος" postag="p-p---nn-" relation="SBJ" head="7" />
+    <word id="6" glaux_id="102476165" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="7" />
+    <word id="7" glaux_id="102476166" form="εἰρήσθω" lemma="λέγω" postag="v3srmm---" relation="PRED" head="0" />
+    <word id="8" glaux_id="102476167" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149872" document_id="347">
+    <word id="1" glaux_id="102476168" form="ὑπὲρ" lemma="ὑπέρ" postag="r--------" relation="AuxP" head="5" />
+    <word id="2" glaux_id="102476169" form="ὧν" lemma="ὅς" postag="p-p---mg-" relation="ADV" head="1" />
+    <word id="3" glaux_id="102476170" form="δέ" lemma="δέ" postag="b--------" relation="AuxY" head="14" />
+    <word id="4" glaux_id="102476171" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="5" />
+    <word id="5" glaux_id="102476172" form="προσήκει" lemma="προσήκω" postag="v3spia---" relation="ADV" head="14" />
+    <word id="6" glaux_id="102476173" form="λέγειν" lemma="λέγω" postag="v--pna---" relation="SBJ" head="5" />
+    <word id="7" glaux_id="102476174" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476175" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="14" />
+    <word id="9" glaux_id="102476176" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="16" />
+    <word id="10" glaux_id="102476177" form="οἷόν" lemma="οἷος" postag="p-s---nn-" relation="PNOM" head="16" />
+    <word id="11" glaux_id="102476178" form="τε" lemma="τε" postag="d--------" relation="MWE" head="10" />
+    <word id="12" glaux_id="102476179" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="14" />
+    <word id="13" glaux_id="102476180" form="βραχυτάτων" lemma="βραχύς" postag="a-p---ngs" relation="ADV" head="12" />
+    <word id="14" glaux_id="102476181" form="ἐρῶ" lemma="λέγω" postag="v1sfia---" relation="PRED" head="0" />
+    <word id="15" glaux_id="102476182" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="16" glaux_id="1000017711" form="E" lemma="E" postag="z--------" relation="ADV" head="8" artificial="elliptic" />
+  </sentence>
+  <sentence id="149873" document_id="347">
+    <word id="1" glaux_id="102476183" form="φησὶ" lemma="φημί" postag="v3spia---" relation="PRED" head="0" />
+    <word id="2" glaux_id="102476184" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="1" />
+    <word id="3" glaux_id="102476185" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="4" />
+    <word id="4" glaux_id="102476186" form="κατήγορος" lemma="κατήγορος" postag="n-s---mn-" relation="SBJ" head="1" />
+    <word id="5" glaux_id="102476187" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="6" />
+    <word id="6" glaux_id="102476188" form="δικαίως" lemma="δίκαιος" postag="d--------" relation="ADV" head="8" />
+    <word id="7" glaux_id="102476189" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="SBJ" head="8" />
+    <word id="8" glaux_id="102476190" form="λαμβάνειν" lemma="λαμβάνω" postag="v--pna---" relation="OBJ" head="1" />
+    <word id="9" glaux_id="102476191" form="τὸ" lemma="ὁ" postag="l-s---na-" relation="ATR" head="13" />
+    <word id="10" glaux_id="102476192" form="παρὰ" lemma="παρά" postag="r--------" relation="AuxP" head="13" />
+    <word id="11" glaux_id="102476193" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102476194" form="πόλεως" lemma="πόλις" postag="n-s---fg-" relation="ATR" head="10" />
+    <word id="13" glaux_id="102476195" form="ἀργύριον" lemma="ἀργύριον" postag="n-s---na-" relation="OBJ" head="8" />
+    <word id="14" glaux_id="102476196" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149874" document_id="347">
+    <word id="1" glaux_id="102476197" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="12" />
+    <word id="2" glaux_id="102476198" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="24" />
+    <word id="3" glaux_id="102476199" form="τῷ" lemma="ὁ" postag="l-s---nd-" relation="ATR" head="4" />
+    <word id="4" glaux_id="102476200" form="σώματι" lemma="σῶμα" postag="n-s---nd-" relation="ADV" head="5" />
+    <word id="5" glaux_id="102476201" form="δύνασθαι" lemma="δύναμαι" postag="v--pnm---" relation="OBJ_CO" head="12" />
+    <word id="6" glaux_id="102476202" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="12" />
+    <word id="7" glaux_id="102476203" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="8" />
+    <word id="8" glaux_id="102476204" form="εἶναι" lemma="εἰμί" postag="v--pna---" relation="OBJ_CO" head="12" />
+    <word id="9" glaux_id="102476205" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="10" />
+    <word id="10" glaux_id="102476206" form="ἀδυνάτων" lemma="ἀδύνατος" postag="a-p---mg-" relation="PNOM" head="8" />
+    <word id="11" glaux_id="102476207" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="12" glaux_id="102476208" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="24" />
+    <word id="13" glaux_id="102476209" form="τέχνην" lemma="τέχνη" postag="n-s---fa-" relation="OBJ" head="14" />
+    <word id="14" glaux_id="102476210" form="ἐπίστασθαι" lemma="ἐπίσταμαι" postag="v--pnm---" relation="OBJ_CO" head="12" />
+    <word id="15" glaux_id="102476211" form="τοιαύτην" lemma="τοιοῦτος" postag="p-s---fa-" relation="ATR" head="13" />
+    <word id="16" glaux_id="102476212" form="ὥστε" lemma="ὥστε" postag="c--------" relation="AuxC" head="14" />
+    <word id="17" glaux_id="102476213" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="20" />
+    <word id="18" glaux_id="102476214" form="ἄνευ" lemma="ἄνευ" postag="r--------" relation="AuxP" head="22" />
+    <word id="19" glaux_id="102476215" form="τοῦ" lemma="ὁ" postag="l-s---ng-" relation="ATR" head="20" />
+    <word id="20" glaux_id="102476216" form="διδομένου" lemma="δίδωμι" postag="v-sppmng-" relation="ADV" head="18" />
+    <word id="21" glaux_id="102476217" form="τούτου" lemma="οὗτος" postag="p-s---ng-" relation="ATR" head="20" />
+    <word id="22" glaux_id="102476218" form="ζῆν" lemma="ζάω" postag="v--pna---" relation="ADV" head="16" />
+    <word id="23" glaux_id="102476219" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="24" glaux_id="1000017712" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149875" document_id="347">
+    <word id="1" glaux_id="102476220" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="3" />
+    <word id="2" glaux_id="102476221" form="τεκμηρίοις" lemma="τεκμήριον" postag="n-p---nd-" relation="OBJ" head="3" />
+    <word id="3" glaux_id="102476222" form="χρῆται" lemma="χράω" postag="v3spim---" relation="PRED" head="0" />
+    <word id="4" glaux_id="102476223" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="8" />
+    <word id="5" glaux_id="102476224" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="17" />
+    <word id="6" glaux_id="102476225" form="τοῦ" lemma="ὁ" postag="l-s---ng-" relation="ATR" head="7" />
+    <word id="7" glaux_id="102476226" form="σώματος" lemma="σῶμα" postag="n-s---ng-" relation="ATR" head="8" />
+    <word id="8" glaux_id="102476227" form="ῥώμης" lemma="ῥώμη" postag="n-s---fg-" relation="ATR_CO" head="17" />
+    <word id="9" glaux_id="102476228" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102476229" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="8" />
+    <word id="11" glaux_id="102476230" form="ἐπὶ" lemma="ἐπί" postag="r--------" relation="AuxP" head="14" />
+    <word id="12" glaux_id="102476231" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="13" />
+    <word id="13" glaux_id="102476232" form="ἵππους" lemma="ἵππος" postag="n-p---ma-" relation="OBJ" head="11" />
+    <word id="14" glaux_id="102476233" form="ἀναβαίνω" lemma="ἀναβαίνω" postag="v1spia---" relation="APOS" head="10" />
+    <word id="15" glaux_id="102476234" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="16" glaux_id="102476235" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="21" />
+    <word id="17" glaux_id="102476236" form="δ’" lemma="δέ" postag="b--------" relation="COORD" head="2" />
+    <word id="18" glaux_id="102476237" form="ἐν" lemma="ἐν" postag="r--------" relation="AuxP" head="21" />
+    <word id="19" glaux_id="102476238" form="τῇ" lemma="ὁ" postag="l-s---fd-" relation="ATR" head="20" />
+    <word id="20" glaux_id="102476239" form="τέχνῃ" lemma="τέχνη" postag="n-s---fd-" relation="ATR" head="18" />
+    <word id="21" glaux_id="102476240" form="εὐπορίας" lemma="εὐπορία" postag="n-s---fg-" relation="ATR_CO" head="17" />
+    <word id="22" glaux_id="102476241" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="23" glaux_id="102476242" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="21" />
+    <word id="24" glaux_id="102476243" form="δύναμαι" lemma="δύναμαι" postag="v1spim---" relation="APOS" head="23" />
+    <word id="25" glaux_id="102476244" form="συνεῖναι" lemma="σύνειμι" postag="v--pna---" relation="OBJ" head="24" />
+    <word id="26" glaux_id="102476245" form="δυναμένοις" lemma="δύναμαι" postag="v-pppmmd-" relation="ADV" head="27" />
+    <word id="27" glaux_id="102476246" form="ἀνθρώποις" lemma="ἄνθρωπος" postag="n-p---md-" relation="OBJ" head="25" />
+    <word id="28" glaux_id="102476247" form="ἀναλίσκειν" lemma="ἀναλίσκω" postag="v--pna---" relation="OBJ" head="26" />
+    <word id="29" glaux_id="102476248" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149876" document_id="347">
+    <word id="1" glaux_id="102476249" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="7" />
+    <word id="2" glaux_id="102476250" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="8" />
+    <word id="3" glaux_id="102476251" form="οὖν" lemma="οὖν" postag="g--------" relation="AuxY" head="20" />
+    <word id="4" glaux_id="102476252" form="ἐκ" lemma="ἐκ" postag="r--------" relation="AuxP" head="7" />
+    <word id="5" glaux_id="102476253" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="6" />
+    <word id="6" glaux_id="102476254" form="τέχνης" lemma="τέχνη" postag="n-s---fg-" relation="ATR" head="4" />
+    <word id="7" glaux_id="102476255" form="εὐπορίαν" lemma="εὐπορία" postag="n-s---fa-" relation="OBJ_CO" head="8" />
+    <word id="8" glaux_id="102476256" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="21" />
+    <word id="9" glaux_id="102476257" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="13" />
+    <word id="10" glaux_id="102476258" form="ἄλλον" lemma="ἄλλος" postag="p-s---ma-" relation="ATR" head="13" />
+    <word id="11" glaux_id="102476259" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="13" />
+    <word id="12" glaux_id="102476260" form="ἐμὸν" lemma="ἐμός" postag="a-s---ma-" relation="ATR" head="13" />
+    <word id="13" glaux_id="102476261" form="βίον" lemma="βίος" postag="n-s---ma-" relation="OBJ_CO" head="8" />
+    <word id="14" glaux_id="102476262" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="15" glaux_id="102476263" form="οἷος" lemma="οἷος" postag="p-s---mn-" relation="PNOM" head="16" />
+    <word id="16" glaux_id="102476264" form="τυγχάνει" lemma="τυγχάνω" postag="v3spia---" relation="ATR" head="13" />
+    <word id="17" glaux_id="102476265" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="18" glaux_id="102476266" form="πάντας" lemma="πᾶς" postag="a-p---ma-" relation="ATR" head="19" />
+    <word id="19" glaux_id="102476267" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="SBJ" head="21" />
+    <word id="20" glaux_id="102476268" form="οἴομαι" lemma="οἴομαι" postag="v1spim---" relation="PRED" head="0" />
+    <word id="21" glaux_id="102476269" form="γιγνώσκειν" lemma="γιγνώσκω" postag="v--pna---" relation="OBJ" head="20" />
+    <word id="22" glaux_id="102476270" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149877" document_id="347">
+    <word id="1" glaux_id="102476271" form="ὅμως" lemma="ὅμως" postag="d--------" relation="ADV" head="7" />
+    <word id="2" glaux_id="102476272" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="7" />
+    <word id="3" glaux_id="102476273" form="κα-" lemma="καί" postag="d--------" relation="AuxZ" head="4" />
+    <word id="4" glaux_id="102476274" form="κἀγὼ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="7" />
+    <word id="5" glaux_id="102476275" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="7" />
+    <word id="6" glaux_id="102476276" form="βραχέων" lemma="βραχύς" postag="a-p---ng-" relation="ADV" head="5" />
+    <word id="7" glaux_id="102476277" form="ἐρῶ" lemma="λέγω" postag="v1sfia---" relation="PRED" head="0" />
+    <word id="8" glaux_id="102476278" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149878" document_id="347">
+    <word id="1" glaux_id="102476279" form="ἐμοὶ" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="6" />
+    <word id="2" glaux_id="102476280" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="20" />
+    <word id="3" glaux_id="102476281" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="5" />
+    <word id="4" glaux_id="102476282" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="20" />
+    <word id="5" glaux_id="102476283" form="πατὴρ" lemma="πατήρ" postag="n-s---mn-" relation="SBJ" head="6" />
+    <word id="6" glaux_id="102476284" form="κατέλιπεν" lemma="καταλείπω" postag="v3saia---" relation="PRED_CO" head="20" />
+    <word id="7" glaux_id="102476285" form="οὐδέν" lemma="οὐδείς" postag="p-s---na-" relation="OBJ" head="6" />
+    <word id="8" glaux_id="102476286" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="9" glaux_id="102476287" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="11" />
+    <word id="10" glaux_id="102476288" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="20" />
+    <word id="11" glaux_id="102476289" form="μητέρα" lemma="μήτηρ" postag="n-s---fa-" relation="OBJ" head="14" />
+    <word id="12" glaux_id="102476290" form="τελευτήσασαν" lemma="τελευτάω" postag="v-sapafa-" relation="ADV" head="11" />
+    <word id="13" glaux_id="102476291" form="πέπαυμαι" lemma="παύω" postag="v1srim---" relation="PRED_CO" head="20" />
+    <word id="14" glaux_id="102476292" form="τρέφων" lemma="τρέφω" postag="v-sppamn-" relation="ADV" head="13" />
+    <word id="15" glaux_id="102476293" form="τρίτον" lemma="τρίτος" postag="a-s---na-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102476294" form="ἔτος" lemma="ἔτος" postag="n-s---na-" relation="ADV" head="13" />
+    <word id="17" glaux_id="102476295" form="τουτί" lemma="οὗτος" postag="p-s---na-" relation="ATR" head="16" />
+    <word id="18" glaux_id="102476296" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102476297" form="παῖδες" lemma="παῖς" postag="n-p---cn-" relation="SBJ" head="23" />
+    <word id="20" glaux_id="102476298" form="δέ" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="21" glaux_id="102476299" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="PNOM" head="23" />
+    <word id="22" glaux_id="102476300" form="οὔπω" lemma="οὔπω" postag="d--------" relation="AuxZ" head="23" />
+    <word id="23" glaux_id="102476301" form="εἰσὶν" lemma="εἰμί" postag="v3ppia---" relation="PRED_CO" head="20" />
+    <word id="24" glaux_id="102476302" form="οἵ" lemma="ὅς" postag="p-p---mn-" relation="SBJ" head="26" />
+    <word id="25" glaux_id="102476303" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="26" />
+    <word id="26" glaux_id="102476304" form="θεραπεύσουσι" lemma="θεραπεύω" postag="v3pfia---" relation="ATR" head="19" />
+    <word id="27" glaux_id="102476305" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149879" document_id="347">
+    <word id="1" glaux_id="102476306" form="τέχνην" lemma="τέχνη" postag="n-s---fa-" relation="OBJ" head="3" />
+    <word id="2" glaux_id="102476307" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="17" />
+    <word id="3" glaux_id="102476308" form="κέκτημαι" lemma="κτάομαι" postag="v1srim---" relation="PRED_CO" head="17" />
+    <word id="4" glaux_id="102476309" form="βραχέα" lemma="βραχύς" postag="a-p---na-" relation="ADV" head="6" />
+    <word id="5" glaux_id="102476310" form="δυναμένην" lemma="δύναμαι" postag="v-sppmfa-" relation="ADV" head="1" />
+    <word id="6" glaux_id="102476311" form="ὠφελεῖν" lemma="ὠφελέω" postag="v--pna---" relation="OBJ" head="5" />
+    <word id="7" glaux_id="102476312" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476313" form="ἣν" lemma="ὅς" postag="p-s---fa-" relation="OBJ" head="13" />
+    <word id="9" glaux_id="102476314" form="αὐτὸς" lemma="αὐτός" postag="p-s---mn-" relation="ADV" head="13" />
+    <word id="10" glaux_id="102476315" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="13" />
+    <word id="11" glaux_id="102476316" form="ἤδη" lemma="ἤδη" postag="d--------" relation="ADV" head="12" />
+    <word id="12" glaux_id="102476317" form="χαλεπῶς" lemma="χαλεπός" postag="d--------" relation="ADV" head="13" />
+    <word id="13" glaux_id="102476318" form="ἐργάζομαι" lemma="ἐργάζομαι" postag="v1spim---" relation="ATR" head="1" />
+    <word id="14" glaux_id="102476319" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="15" glaux_id="102476320" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102476321" form="διαδεξόμενον" lemma="διαδέχομαι" postag="v-sfpmma-" relation="OBJ" head="21" />
+    <word id="17" glaux_id="102476322" form="δ’" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="18" glaux_id="102476323" form="αὐτὴν" lemma="αὐτός" postag="p-s---fa-" relation="OBJ" head="16" />
+    <word id="19" glaux_id="102476324" form="οὔπω" lemma="οὔπω" postag="d--------" relation="AuxZ" head="20" />
+    <word id="20" glaux_id="102476325" form="δύναμαι" lemma="δύναμαι" postag="v1spim---" relation="PRED_CO" head="17" />
+    <word id="21" glaux_id="102476326" form="κτήσασθαι" lemma="κτάομαι" postag="v--anm---" relation="OBJ" head="20" />
+    <word id="22" glaux_id="102476327" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149880" document_id="347">
+    <word id="1" glaux_id="102476328" form="πρόσοδος" lemma="πρόσοδος" postag="n-s---fn-" relation="SBJ" head="5" />
+    <word id="2" glaux_id="102476329" form="δέ" lemma="δέ" postag="b--------" relation="AuxY" head="5" />
+    <word id="3" glaux_id="102476330" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="PNOM" head="5" />
+    <word id="4" glaux_id="102476331" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="6" />
+    <word id="5" glaux_id="102476332" form="ἔστιν" lemma="εἰμί" postag="v3spia---" relation="PRED" head="0" />
+    <word id="6" glaux_id="102476333" form="ἄλλη" lemma="ἄλλος" postag="p-s---fn-" relation="ATR" head="1" />
+    <word id="7" glaux_id="102476334" form="πλὴν" lemma="πλήν" postag="r--------" relation="AuxP" head="6" />
+    <word id="8" glaux_id="102476335" form="ταύτης" lemma="οὗτος" postag="p-s---fg-" relation="ADV" head="7" />
+    <word id="9" glaux_id="102476336" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102476337" form="ἣν" lemma="ὅς" postag="p-s---fa-" relation="OBJ" head="12" />
+    <word id="11" glaux_id="102476338" form="ἂν" lemma="ἐάν" postag="c--------" relation="AuxC" head="15" />
+    <word id="12" glaux_id="102476339" form="ἀφέλησθέ" lemma="ἀφαιρέω" postag="v2pasa---" relation="ADV" head="11" />
+    <word id="13" glaux_id="102476340" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="12" />
+    <word id="14" glaux_id="102476341" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="15" glaux_id="102476342" form="κινδυνεύσαιμ’" lemma="κινδυνεύω" postag="v1saoa---" relation="ATR" head="1" />
+    <word id="16" glaux_id="102476343" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="15" />
+    <word id="17" glaux_id="102476344" form="ὑπὸ" lemma="ὑπό" postag="r--------" relation="AuxP" head="20" />
+    <word id="18" glaux_id="102476345" form="τῇ" lemma="ὁ" postag="l-s---fd-" relation="ATR" head="21" />
+    <word id="19" glaux_id="102476346" form="δυσχερεστάτῃ" lemma="δυσχερής" postag="a-s---fds" relation="ATR" head="21" />
+    <word id="20" glaux_id="102476347" form="γενέσθαι" lemma="γίγνομαι" postag="v--anm---" relation="OBJ" head="15" />
+    <word id="21" glaux_id="102476348" form="τύχῃ" lemma="τύχη" postag="n-s---fd-" relation="PNOM" head="17" />
+    <word id="22" glaux_id="102476349" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149881" document_id="347">
+    <word id="1" glaux_id="102476350" form="μὴ" lemma="μή" postag="d--------" relation="AuxZ" head="15" />
+    <word id="2" glaux_id="102476351" form="τοίνυν" lemma="τοίνυν" postag="g--------" relation="AuxY" head="15" />
+    <word id="3" glaux_id="102476352" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="4" glaux_id="102476353" form="ἐπειδή" lemma="ἐπειδή" postag="c--------" relation="AuxC" head="15" />
+    <word id="5" glaux_id="102476354" form="γε" lemma="γε" postag="d--------" relation="AuxZ" head="6" />
+    <word id="6" glaux_id="102476355" form="ἔστιν" lemma="εἰμί" postag="v3spia---" relation="ADV" head="4" />
+    <word id="7" glaux_id="102476356" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476357" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="9" />
+    <word id="9" glaux_id="102476358" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="15" />
+    <word id="10" glaux_id="102476359" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="11" glaux_id="102476360" form="σῶσαί" lemma="σῴζω" postag="v--ana---" relation="SBJ" head="6" />
+    <word id="12" glaux_id="102476361" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="11" />
+    <word id="13" glaux_id="102476362" form="δικαίως" lemma="δίκαιος" postag="d--------" relation="ADV" head="11" />
+    <word id="14" glaux_id="102476363" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="15" glaux_id="102476364" form="ἀπολέσητε" lemma="ἀπόλλυμι" postag="v2pasa---" relation="PRED" head="0" />
+    <word id="16" glaux_id="102476365" form="ἀδίκως" lemma="ἄδικος" postag="d--------" relation="ADV" head="15" />
+    <word id="17" glaux_id="102476366" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149882" document_id="347">
+    <word id="1" glaux_id="102476367" form="μη" lemma="μή" postag="d--------" relation="AuxZ" head="15" />
+    <word id="2" glaux_id="102476368" form="-δὲ" lemma="δέ" postag="b--------" relation="MWE" head="1" />
+    <word id="3" glaux_id="102476369" form="ἃ" lemma="ὅς" postag="p-p---na-" relation="OBJ" head="9" />
+    <word id="4" glaux_id="102476370" form="νεωτέρῳ" lemma="νέος" postag="a-s---mdc" relation="PNOM_CO" head="5" />
+    <word id="5" glaux_id="102476371" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="8" />
+    <word id="6" glaux_id="102476372" form="μᾶλλον" lemma="μάλα" postag="d-------c" relation="ADV" head="7" />
+    <word id="7" glaux_id="102476373" form="ἐρρωμένῳ" lemma="ἐρρωμένος" postag="a-s---md-" relation="PNOM_CO" head="5" />
+    <word id="8" glaux_id="102476374" form="ὄντι" lemma="εἰμί" postag="v-sppamd-" relation="OBJ" head="9" />
+    <word id="9" glaux_id="102476375" form="ἔδοτε" lemma="δίδωμι" postag="v2paia---" relation="OBJ" head="15" />
+    <word id="10" glaux_id="102476376" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="11" glaux_id="102476377" form="πρεσβύτερον" lemma="πρέσβυς" postag="a-s---mac" relation="PNOM_CO" head="12" />
+    <word id="12" glaux_id="102476378" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="14" />
+    <word id="13" glaux_id="102476379" form="ἀσθενέστερον" lemma="ἀσθενής" postag="a-s---mac" relation="PNOM_CO" head="12" />
+    <word id="14" glaux_id="102476380" form="γιγνόμενον" lemma="γίγνομαι" postag="v-sppmma-" relation="OBJ" head="15" />
+    <word id="15" glaux_id="102476381" form="ἀφέλησθε" lemma="ἀφαιρέω" postag="v2pasa---" relation="PRED" head="0" />
+    <word id="16" glaux_id="102476382" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149883" document_id="347">
+    <word id="1" glaux_id="102476383" form="μη" lemma="μή" postag="d--------" relation="AuxZ" head="23" />
+    <word id="2" glaux_id="102476384" form="-δὲ" lemma="δέ" postag="b--------" relation="MWE" head="1" />
+    <word id="3" glaux_id="102476385" form="πρότερον" lemma="πρότερος" postag="d-------c" relation="ADV" head="12" />
+    <word id="4" glaux_id="102476386" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="8" />
+    <word id="5" glaux_id="102476387" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="12" />
+    <word id="6" glaux_id="102476388" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="8" />
+    <word id="7" glaux_id="102476389" form="οὐδὲν" lemma="οὐδείς" postag="p-s---na-" relation="ATR" head="9" />
+    <word id="8" glaux_id="102476390" form="ἔχοντας" lemma="ἔχω" postag="v-pppama-" relation="ADV" head="5" />
+    <word id="9" glaux_id="102476391" form="κακὸν" lemma="κακός" postag="a-s---na-" relation="OBJ" head="8" />
+    <word id="10" glaux_id="102476392" form="ἐλεημονέστατοι" lemma="ἐλεήμων" postag="a-p---mns" relation="PNOM" head="12" />
+    <word id="11" glaux_id="102476393" form="δοκοῦντες" lemma="δοκέω" postag="v-pppamn-" relation="ADV" head="23" />
+    <word id="12" glaux_id="102476394" form="εἶναι" lemma="εἰμί" postag="v--pna---" relation="OBJ" head="11" />
+    <word id="13" glaux_id="102476395" form="νυνὶ" lemma="νυνί" postag="d--------" relation="ADV" head="23" />
+    <word id="14" glaux_id="102476396" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="23" />
+    <word id="15" glaux_id="102476397" form="τοῦτον" lemma="οὗτος" postag="p-s---ma-" relation="ADV" head="14" />
+    <word id="16" glaux_id="102476398" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="21" />
+    <word id="17" glaux_id="102476399" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="19" />
+    <word id="18" glaux_id="102476400" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="19" />
+    <word id="19" glaux_id="102476401" form="ἐχθροῖς" lemma="ἐχθρός" postag="a-p---md-" relation="ADV" head="20" />
+    <word id="20" glaux_id="102476402" form="ἐλεινοὺς" lemma="ἐλεεινός" postag="a-p---ma-" relation="PNOM" head="21" />
+    <word id="21" glaux_id="102476403" form="ὄντας" lemma="εἰμί" postag="v-pppama-" relation="OBJ" head="23" />
+    <word id="22" glaux_id="102476404" form="ἀγρίως" lemma="ἄγριος" postag="d--------" relation="ADV" head="23" />
+    <word id="23" glaux_id="102476405" form="ἀποδέξησθε" lemma="ἀποδέχομαι" postag="v2pasm---" relation="PRED" head="0" />
+    <word id="24" glaux_id="102476406" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149884" document_id="347">
+    <word id="1" glaux_id="102476407" form="μη" lemma="μή" postag="d--------" relation="AuxZ" head="14" />
+    <word id="2" glaux_id="102476408" form="-δ’" lemma="δέ" postag="b--------" relation="MWE" head="1" />
+    <word id="3" glaux_id="102476409" form="ἐμὲ" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="5" />
+    <word id="4" glaux_id="102476410" form="τολμήσαντες" lemma="τολμάω" postag="v-papamn-" relation="ADV" head="14" />
+    <word id="5" glaux_id="102476411" form="ἀδικῆσαι" lemma="ἀδικέω" postag="v--ana---" relation="OBJ" head="4" />
+    <word id="6" glaux_id="102476412" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="8" />
+    <word id="7" glaux_id="102476413" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="8" />
+    <word id="8" glaux_id="102476414" form="ἄλλους" lemma="ἄλλος" postag="p-p---ma-" relation="SBJ" head="13" />
+    <word id="9" glaux_id="102476415" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="8" />
+    <word id="10" glaux_id="102476416" form="ὁμοίως" lemma="ὅμοιος" postag="d--------" relation="ADV" head="12" />
+    <word id="11" glaux_id="102476417" form="ἐμοὶ" lemma="ἐγώ" postag="p1s---cd-" relation="ADV" head="10" />
+    <word id="12" glaux_id="102476418" form="διακειμένους" lemma="διάκειμαι" postag="v-prpmma-" relation="ATR" head="8" />
+    <word id="13" glaux_id="102476419" form="ἀθυμῆσαι" lemma="ἀθυμέω" postag="v--ana---" relation="OBJ" head="14" />
+    <word id="14" glaux_id="102476420" form="ποιήσητε" lemma="ποιέω" postag="v2pasa---" relation="PRED" head="0" />
+    <word id="15" glaux_id="102476421" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149885" document_id="347">
+    <word id="1" glaux_id="102476422" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="5" />
+    <word id="2" glaux_id="102476423" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="5" />
+    <word id="3" glaux_id="102476424" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="5" />
+    <word id="4" glaux_id="102476425" form="ἄτοπον" lemma="ἄτοπος" postag="a-s---nn-" relation="PNOM" head="5" />
+    <word id="5" glaux_id="102476426" form="εἴη" lemma="εἰμί" postag="v3spoa---" relation="PRED" head="0" />
+    <word id="6" glaux_id="102476427" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102476428" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="8" />
+    <word id="8" glaux_id="102476429" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="5" />
+    <word id="9" glaux_id="102476430" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102476431" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="5" />
+    <word id="11" glaux_id="102476432" form="ὅτε" lemma="ὅτε" postag="c--------" relation="AuxC" head="21" />
+    <word id="12" glaux_id="102476433" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="28" />
+    <word id="13" glaux_id="102476434" form="ἁπλῆ" lemma="ἁπλόος" postag="a-s---fn-" relation="PNOM" head="15" />
+    <word id="14" glaux_id="102476435" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="ADV" head="15" />
+    <word id="15" glaux_id="102476436" form="ἦν" lemma="εἰμί" postag="v3siia---" relation="ADV" head="11" />
+    <word id="16" glaux_id="102476437" form="ἡ" lemma="ὁ" postag="l-s---fn-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102476438" form="συμφορά" lemma="συμφορά" postag="n-s---fn-" relation="SBJ" head="15" />
+    <word id="18" glaux_id="102476439" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102476440" form="τότε" lemma="τότε" postag="d--------" relation="ADV" head="21" />
+    <word id="20" glaux_id="102476441" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="21" />
+    <word id="21" glaux_id="102476442" form="φαινοίμην" lemma="φαίνω" postag="v1spom---" relation="ADV_CO" head="28" />
+    <word id="22" glaux_id="102476443" form="λαμβάνων" lemma="λαμβάνω" postag="v-sppamn-" relation="ADV" head="21" />
+    <word id="23" glaux_id="102476444" form="τὸ" lemma="ὁ" postag="l-s---na-" relation="ATR" head="24" />
+    <word id="24" glaux_id="102476445" form="ἀργύριον" lemma="ἀργύριον" postag="n-s---na-" relation="OBJ" head="22" />
+    <word id="25" glaux_id="102476446" form="τοῦτο" lemma="οὗτος" postag="p-s---na-" relation="ATR" head="24" />
+    <word id="26" glaux_id="102476447" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="27" glaux_id="102476448" form="νῦν" lemma="νῦν" postag="d--------" relation="ADV" head="43" />
+    <word id="28" glaux_id="102476449" form="δ’" lemma="δέ" postag="b--------" relation="COORD" head="10" />
+    <word id="29" glaux_id="102476450" form="ἐπειδὴ" lemma="ἐπειδή" postag="c--------" relation="AuxC" head="43" />
+    <word id="30" glaux_id="102476451" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="34" />
+    <word id="31" glaux_id="102476452" form="γῆρας" lemma="γῆρας" postag="n-s---nn-" relation="SBJ_CO" head="34" />
+    <word id="32" glaux_id="102476453" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="34" />
+    <word id="33" glaux_id="102476454" form="νόσοι" lemma="νόσος" postag="n-p---fn-" relation="SBJ_CO" head="34" />
+    <word id="34" glaux_id="102476455" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="39" />
+    <word id="35" glaux_id="102476456" form="τὰ" lemma="ὁ" postag="l-p---nn-" relation="ATR" head="38" />
+    <word id="36" glaux_id="102476457" form="τούτοις" lemma="οὗτος" postag="p-p---nd-" relation="OBJ" head="37" />
+    <word id="37" glaux_id="102476458" form="ἑπόμενα" lemma="ἕπομαι" postag="v-pppmnn-" relation="ATR" head="38" />
+    <word id="38" glaux_id="102476459" form="κακὰ" lemma="κακός" postag="a-p---nn-" relation="SBJ_CO" head="34" />
+    <word id="39" glaux_id="102476460" form="προσγίγνεταί" lemma="προσγίγνομαι" postag="v3spim---" relation="ADV" head="29" />
+    <word id="40" glaux_id="102476461" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="39" />
+    <word id="41" glaux_id="102476462" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="42" glaux_id="102476463" form="τότε" lemma="τότε" postag="d--------" relation="ADV" head="43" />
+    <word id="43" glaux_id="102476464" form="ἀφαιρεθείην" lemma="ἀφαιρέω" postag="v1saop---" relation="ADV_CO" head="28" />
+    <word id="44" glaux_id="102476465" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149886" document_id="347">
+    <word id="1" glaux_id="102476466" form="δοκεῖ" lemma="δοκέω" postag="v3spia---" relation="PRED" head="0" />
+    <word id="2" glaux_id="102476467" form="δέ" lemma="δέ" postag="b--------" relation="AuxY" head="1" />
+    <word id="3" glaux_id="102476468" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="1" />
+    <word id="4" glaux_id="102476469" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102476470" form="πενίας" lemma="πενία" postag="n-s---fg-" relation="ATR" head="9" />
+    <word id="6" glaux_id="102476471" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="5" />
+    <word id="7" glaux_id="102476472" form="ἐμῆς" lemma="ἐμός" postag="a-s---fg-" relation="ATR" head="5" />
+    <word id="8" glaux_id="102476473" form="τὸ" lemma="ὁ" postag="l-s---na-" relation="ATR" head="9" />
+    <word id="9" glaux_id="102476474" form="μέγεθος" lemma="μέγεθος" postag="n-s---na-" relation="OBJ" head="13" />
+    <word id="10" glaux_id="102476475" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="11" />
+    <word id="11" glaux_id="102476476" form="κατήγορος" lemma="κατήγορος" postag="n-s---mn-" relation="SBJ" head="1" />
+    <word id="12" glaux_id="102476477" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="13" />
+    <word id="13" glaux_id="102476478" form="ἐπιδεῖξαι" lemma="ἐπιδείκνυμι" postag="v--ana---" relation="OBJ" head="1" />
+    <word id="14" glaux_id="102476479" form="σαφέστατα" lemma="σαφής" postag="a-p---nas" relation="ADV" head="13" />
+    <word id="15" glaux_id="102476480" form="μόνος" lemma="μόνος" postag="a-s---mn-" relation="ADV" head="1" />
+    <word id="16" glaux_id="102476481" form="ἀνθρώπων" lemma="ἄνθρωπος" postag="n-p---mg-" relation="ATR" head="15" />
+    <word id="17" glaux_id="102476482" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149887" document_id="347">
+    <word id="1" glaux_id="102476483" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="14" />
+    <word id="2" glaux_id="102476484" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="14" />
+    <word id="3" glaux_id="102476485" form="ἐγὼ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="7" />
+    <word id="4" glaux_id="102476486" form="κατασταθεὶς" lemma="καθίστημι" postag="v-sappmn-" relation="ADV" head="7" />
+    <word id="5" glaux_id="102476487" form="χορηγὸς" lemma="χορηγός" postag="n-s---mn-" relation="PNOM" head="4" />
+    <word id="6" glaux_id="102476488" form="τραγῳδοῖς" lemma="τραγῳδός" postag="n-p---md-" relation="ATR" head="5" />
+    <word id="7" glaux_id="102476489" form="προκαλεσαίμην" lemma="προκαλέω" postag="v1saom---" relation="ADV" head="1" />
+    <word id="8" glaux_id="102476490" form="αὐτὸν" lemma="αὐτός" postag="p-s---ma-" relation="OBJ" head="7" />
+    <word id="9" glaux_id="102476491" form="εἰς" lemma="εἰς" postag="r--------" relation="AuxP" head="7" />
+    <word id="10" glaux_id="102476492" form="ἀντίδοσιν" lemma="ἀντίδοσις" postag="n-s---fa-" relation="OBJ" head="9" />
+    <word id="11" glaux_id="102476493" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="12" glaux_id="102476494" form="δεκάκις" lemma="δεκάκις" postag="d--------" relation="ADV" head="14" />
+    <word id="13" glaux_id="102476495" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="14" />
+    <word id="14" glaux_id="102476496" form="ἕλοιτο" lemma="αἱρέω" postag="v3saom---" relation="PRED" head="0" />
+    <word id="15" glaux_id="102476497" form="χορηγῆσαι" lemma="χορηγέω" postag="v--ana---" relation="OBJ" head="14" />
+    <word id="16" glaux_id="102476498" form="μᾶλλον" lemma="μάλα" postag="d-------c" relation="ADV" head="15" />
+    <word id="17" glaux_id="102476499" form="ἢ" lemma="ἤ" postag="c--------" relation="AuxC" head="16" />
+    <word id="18" glaux_id="102476500" form="ἀντιδοῦναι" lemma="ἀντιδίδωμι" postag="v--ana---" relation="ADV" head="17" />
+    <word id="19" glaux_id="102476501" form="ἅπαξ" lemma="ἅπαξ" postag="d--------" relation="ADV" head="18" />
+    <word id="20" glaux_id="102476502" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149888" document_id="347">
+    <word id="1" glaux_id="102476503" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="5" />
+    <word id="2" glaux_id="102476504" form="πῶς" lemma="πῶς" postag="d--------" relation="ADV" head="5" />
+    <word id="3" glaux_id="102476505" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="5" />
+    <word id="4" glaux_id="102476506" form="δεινόν" lemma="δεινός" postag="a-s---nn-" relation="PNOM" head="5" />
+    <word id="5" glaux_id="102476507" form="ἐστι" lemma="εἰμί" postag="v3spia---" relation="PRED" head="0" />
+    <word id="6" glaux_id="102476508" form="νῦν" lemma="νῦν" postag="d--------" relation="ADV" head="8" />
+    <word id="7" glaux_id="102476509" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="21" />
+    <word id="8" glaux_id="102476510" form="κατηγορεῖν" lemma="κατηγορέω" postag="v--pna---" relation="SBJ_CO" head="21" />
+    <word id="9" glaux_id="102476511" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="8" />
+    <word id="10" glaux_id="102476512" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="15" />
+    <word id="11" glaux_id="102476513" form="πολλὴν" lemma="πολύς" postag="a-s---fa-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102476514" form="εὐπορίαν" lemma="εὐπορία" postag="n-s---fa-" relation="ADV" head="10" />
+    <word id="13" glaux_id="102476515" form="ἐξ" lemma="ἐκ" postag="r--------" relation="AuxP" head="16" />
+    <word id="14" glaux_id="102476516" form="ἴσου" lemma="ἴσος" postag="a-s---ng-" relation="ADV" head="13" />
+    <word id="15" glaux_id="102476517" form="δύναμαι" lemma="δύναμαι" postag="v1spim---" relation="OBJ" head="9" />
+    <word id="16" glaux_id="102476518" form="συνεῖναι" lemma="σύνειμι" postag="v--pna---" relation="OBJ" head="15" />
+    <word id="17" glaux_id="102476519" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="18" />
+    <word id="18" glaux_id="102476520" form="πλουσιωτάτοις" lemma="πλούσιος" postag="a-p---mds" relation="OBJ" head="16" />
+    <word id="19" glaux_id="102476521" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="20" glaux_id="102476522" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="30" />
+    <word id="21" glaux_id="102476523" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="5" />
+    <word id="22" glaux_id="102476524" form="ὧν" lemma="ὅς" postag="p-p---ng-" relation="OBJ" head="24" />
+    <word id="23" glaux_id="102476525" form="ἐγὼ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="24" />
+    <word id="24" glaux_id="102476526" form="λέγω" lemma="λέγω" postag="v1spia---" relation="ATR" head="26" />
+    <word id="25" glaux_id="102476527" form="τύχοι" lemma="τυγχάνω" postag="v3saoa---" relation="ADV" head="20" />
+    <word id="26" glaux_id="102476528" form="τι" lemma="τις" postag="p-s---nn-" relation="SBJ" head="25" />
+    <word id="27" glaux_id="102476529" form="γενόμενον" lemma="γίγνομαι" postag="v-sapmnn-" relation="SBJ" head="25" />
+    <word id="28" glaux_id="102476530" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="29" glaux_id="102476531" form="τοιοῦτον" lemma="τοιοῦτος" postag="p-s---ma-" relation="PNOM" head="30" />
+    <word id="30" glaux_id="102476532" form="εἶναι" lemma="εἰμί" postag="v--pna---" relation="SBJ_CO" head="21" />
+    <word id="31" glaux_id="102476533" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149889" document_id="347">
+    <word id="1" glaux_id="102476534" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="5" />
+    <word id="2" glaux_id="102476535" form="τί" lemma="τίς" postag="p-s---nn-" relation="SBJ" head="5" />
+    <word id="3" glaux_id="102476536" form="πονηρότερον" lemma="πονηρός" postag="a-s---nnc" relation="PNOM" head="5" />
+    <word id="4" glaux_id="102476537" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="5" glaux_id="1000017713" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149890" document_id="347">
+    <word id="1" glaux_id="102476538" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="29" />
+    <word id="2" glaux_id="102476539" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="29" />
+    <word id="3" glaux_id="102476540" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="5" />
+    <word id="4" glaux_id="102476541" form="ἐμῆς" lemma="ἐμός" postag="a-s---fg-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102476542" form="ἱππικῆς" lemma="ἱππικός" postag="a-s---fg-" relation="ADV" head="1" />
+    <word id="6" glaux_id="102476543" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102476544" form="ἧς" lemma="ὅς" postag="p-s---fg-" relation="OBJ" head="10" />
+    <word id="8" glaux_id="102476545" form="οὗτος" lemma="οὗτος" postag="p-s---mn-" relation="SBJ" head="9" />
+    <word id="9" glaux_id="102476546" form="ἐτόλμησε" lemma="τολμάω" postag="v3saia---" relation="ATR" head="5" />
+    <word id="10" glaux_id="102476547" form="μνησθῆναι" lemma="μιμνῄσκω" postag="v--anp---" relation="OBJ" head="9" />
+    <word id="11" glaux_id="102476548" form="πρὸς" lemma="πρός" postag="r--------" relation="AuxP" head="10" />
+    <word id="12" glaux_id="102476549" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="ADV" head="11" />
+    <word id="13" glaux_id="102476550" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="14" glaux_id="102476551" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="18" />
+    <word id="15" glaux_id="102476552" form="-τε" lemma="τε" postag="b--------" relation="AuxY" head="20" />
+    <word id="16" glaux_id="102476553" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102476554" form="τύχην" lemma="τύχη" postag="n-s---fa-" relation="OBJ" head="18" />
+    <word id="18" glaux_id="102476555" form="δείσας" lemma="δείδω" postag="v-sapamn-" relation="ADV_CO" head="20" />
+    <word id="19" glaux_id="102476556" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="22" />
+    <word id="20" glaux_id="102476557" form="-τε" lemma="τε" postag="b--------" relation="COORD" head="9" />
+    <word id="21" glaux_id="102476558" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="OBJ" head="22" />
+    <word id="22" glaux_id="102476559" form="αἰσχυνθείς" lemma="αἰσχύνω" postag="v-sappmn-" relation="ADV_CO" head="20" />
+    <word id="23" glaux_id="102476560" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="24" glaux_id="102476561" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="25" />
+    <word id="25" glaux_id="102476562" form="πολὺς" lemma="πολύς" postag="a-s---mn-" relation="PNOM" head="29" />
+    <word id="26" glaux_id="102476563" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="27" />
+    <word id="27" glaux_id="102476564" form="λόγος" lemma="λόγος" postag="n-s---mn-" relation="SBJ" head="29" />
+    <word id="28" glaux_id="102476565" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="29" glaux_id="1000017714" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149891" document_id="347">
+    <word id="1" glaux_id="102476566" form="ἐγὼ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="8" />
+    <word id="2" glaux_id="102476567" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="8" />
+    <word id="3" glaux_id="102476568" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="4" glaux_id="102476569" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="5" />
+    <word id="5" glaux_id="102476570" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="8" />
+    <word id="6" glaux_id="102476571" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102476572" form="πάντας" lemma="πᾶς" postag="a-p---ma-" relation="ATR" head="10" />
+    <word id="8" glaux_id="102476573" form="οἶμαι" lemma="οἴομαι" postag="v1spim---" relation="PRED" head="0" />
+    <word id="9" glaux_id="102476574" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="10" />
+    <word id="10" glaux_id="102476575" form="ἔχοντάς" lemma="ἔχω" postag="v-pppama-" relation="SBJ" head="15" />
+    <word id="11" glaux_id="102476576" form="τι" lemma="τις" postag="p-s---na-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102476577" form="δυστύχημα" lemma="δυστύχημα" postag="n-s---na-" relation="OBJ" head="10" />
+    <word id="13" glaux_id="102476578" form="τοῦτο" lemma="οὗτος" postag="p-s---na-" relation="OBJ" head="14" />
+    <word id="14" glaux_id="102476579" form="ζητεῖν" lemma="ζητέω" postag="v--pna---" relation="OBJ_CO" head="15" />
+    <word id="15" glaux_id="102476580" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="8" />
+    <word id="16" glaux_id="102476581" form="τοῦτο" lemma="οὗτος" postag="p-s---na-" relation="OBJ" head="17" />
+    <word id="17" glaux_id="102476582" form="φιλοσοφεῖν" lemma="φιλοσοφέω" postag="v--pna---" relation="OBJ_CO" head="15" />
+    <word id="18" glaux_id="102476583" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102476584" form="ὅπως" lemma="ὅπως" postag="c--------" relation="AuxC" head="15" />
+    <word id="20" glaux_id="102476585" form="ὡς" lemma="ὡς" postag="d--------" relation="AuxZ" head="21" />
+    <word id="21" glaux_id="102476586" form="ἀλυπότατα" lemma="ἄλυπος" postag="a-p---nas" relation="ADV" head="22" />
+    <word id="22" glaux_id="102476587" form="μεταχειριοῦνται" lemma="μεταχειρίζω" postag="v3pfim---" relation="ADV" head="19" />
+    <word id="23" glaux_id="102476588" form="τὸ" lemma="ὁ" postag="l-s---na-" relation="ATR" head="25" />
+    <word id="24" glaux_id="102476589" form="συμβεβηκὸς" lemma="συμβαίνω" postag="v-srpana-" relation="ATR" head="25" />
+    <word id="25" glaux_id="102476590" form="πάθος" lemma="πάθος" postag="n-s---na-" relation="OBJ" head="22" />
+    <word id="26" glaux_id="102476591" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149892" document_id="347">
+    <word id="1" glaux_id="102476592" form="ὧν" lemma="ὅς" postag="p-p---mg-" relation="ATR" head="2" />
+    <word id="2" glaux_id="102476593" form="εἷς" lemma="εἷς" postag="m-s---mn-" relation="PNOM" head="21" />
+    <word id="3" glaux_id="102476594" form="ἐγώ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="21" />
+    <word id="4" glaux_id="102476595" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="5" glaux_id="102476596" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="0" />
+    <word id="6" glaux_id="102476597" form="περιπεπτωκὼς" lemma="περιπίπτω" postag="v-srpamn-" relation="ADV" head="12" />
+    <word id="7" glaux_id="102476598" form="τοιαύτῃ" lemma="τοιοῦτος" postag="p-s---fd-" relation="ATR" head="8" />
+    <word id="8" glaux_id="102476599" form="συμφορᾷ" lemma="συμφορά" postag="n-s---fd-" relation="ADV" head="6" />
+    <word id="9" glaux_id="102476600" form="ταύτην" lemma="οὗτος" postag="p-s---fa-" relation="OBJ" head="12" />
+    <word id="10" glaux_id="102476601" form="ἐμαυτῷ" lemma="ἐμαυτοῦ" postag="p-s---md-" relation="ADV" head="12" />
+    <word id="11" glaux_id="102476602" form="ῥᾳστώνην" lemma="ῥᾳστώνη" postag="n-s---fa-" relation="OCOMP" head="12" />
+    <word id="12" glaux_id="102476603" form="ἐξηῦρον" lemma="ἐξευρίσκω" postag="v1saia---" relation="PRED_CO" head="5" />
+    <word id="13" glaux_id="102476604" form="εἰς" lemma="εἰς" postag="r--------" relation="AuxP" head="12" />
+    <word id="14" glaux_id="102476605" form="τὰς" lemma="ὁ" postag="l-p---fa-" relation="ATR" head="15" />
+    <word id="15" glaux_id="102476606" form="ὁδοὺς" lemma="ὁδός" postag="n-p---fa-" relation="OBJ" head="13" />
+    <word id="16" glaux_id="102476607" form="τὰς" lemma="ὁ" postag="l-p---fa-" relation="ATR" head="15" />
+    <word id="17" glaux_id="102476608" form="μακροτέρας" lemma="μακρός" postag="a-p---fac" relation="ATR" head="15" />
+    <word id="18" glaux_id="102476609" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="19" />
+    <word id="19" glaux_id="102476610" form="ἀναγκαίων" lemma="ἀναγκαῖος" postag="a-p---fg-" relation="ATR" head="15" />
+    <word id="20" glaux_id="102476611" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="21" glaux_id="1000017715" form="E" lemma="E" postag="z--------" relation="PRED_CO" head="5" artificial="elliptic" />
+  </sentence>
+  <sentence id="149893" document_id="347">
+    <word id="1" glaux_id="102476612" form="ὃ" lemma="ὅς" postag="p-s---na-" relation="SBJ" head="31" />
+    <word id="2" glaux_id="102476613" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="28" />
+    <word id="3" glaux_id="102476614" form="μέγιστον" lemma="μέγας" postag="a-s---nns" relation="ATR" head="8" />
+    <word id="4" glaux_id="102476615" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="5" glaux_id="102476616" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="6" />
+    <word id="6" glaux_id="102476617" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="28" />
+    <word id="7" glaux_id="102476618" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476619" form="τεκμήριον" lemma="τεκμήριον" postag="n-s---nn-" relation="PNOM" head="31" />
+    <word id="9" glaux_id="102476620" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="8" />
+    <word id="10" glaux_id="102476621" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="13" />
+    <word id="11" glaux_id="102476622" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102476623" form="συμφορὰν" lemma="συμφορά" postag="n-s---fa-" relation="ADV_CO" head="10" />
+    <word id="13" glaux_id="102476624" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="COORD" head="26" />
+    <word id="14" glaux_id="102476625" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="17" />
+    <word id="15" glaux_id="102476626" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="13" />
+    <word id="16" glaux_id="102476627" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102476628" form="ὕβριν" lemma="ὕβρις" postag="n-s---fa-" relation="ADV_CO" head="15" />
+    <word id="18" glaux_id="102476629" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102476630" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="17" />
+    <word id="20" glaux_id="102476631" form="οὗτός" lemma="οὗτος" postag="p-s---mn-" relation="SBJ" head="21" />
+    <word id="21" glaux_id="102476632" form="φησιν" lemma="φημί" postag="v3spia---" relation="ADV" head="19" />
+    <word id="22" glaux_id="102476633" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="23" glaux_id="102476634" form="ἐπὶ" lemma="ἐπί" postag="r--------" relation="AuxP" head="26" />
+    <word id="24" glaux_id="102476635" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="25" />
+    <word id="25" glaux_id="102476636" form="ἵππους" lemma="ἵππος" postag="n-p---ma-" relation="OBJ" head="23" />
+    <word id="26" glaux_id="102476637" form="ἀναβαίνω" lemma="ἀναβαίνω" postag="v1spia---" relation="OBJ" head="9" />
+    <word id="27" glaux_id="102476638" form="ῥᾴδιόν" lemma="ῥᾴδιος" postag="a-s---nn-" relation="PNOM" head="28" />
+    <word id="28" glaux_id="102476639" form="ἐστι" lemma="εἰμί" postag="v3spia---" relation="PRED" head="0" />
+    <word id="29" glaux_id="102476640" form="μαθεῖν" lemma="μανθάνω" postag="v--ana---" relation="ADV" head="27" />
+    <word id="30" glaux_id="102476641" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="31" glaux_id="1000017716" form="E" lemma="E" postag="z--------" relation="SBJ" head="28" artificial="elliptic" />
+  </sentence>
+  <sentence id="149894" document_id="347">
+    <word id="1" glaux_id="102476642" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="9" />
+    <word id="2" glaux_id="102476643" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="9" />
+    <word id="3" glaux_id="102476644" form="ἐκεκτήμην" lemma="κτάομαι" postag="v1slim---" relation="ADV" head="1" />
+    <word id="4" glaux_id="102476645" form="οὐσίαν" lemma="οὐσία" postag="n-s---fa-" relation="OBJ" head="3" />
+    <word id="5" glaux_id="102476646" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="6" glaux_id="102476647" form="ἐπ’" lemma="ἐπί" postag="r--------" relation="AuxP" head="9" />
+    <word id="7" glaux_id="102476648" form="ἀστράβης" lemma="ἀστράβη" postag="n-s---fg-" relation="ADV" head="6" />
+    <word id="8" glaux_id="102476649" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="9" />
+    <word id="9" glaux_id="102476650" form="ὠχούμην" lemma="ὀχέω" postag="v1siim---" relation="PRED_CO" head="11" />
+    <word id="10" glaux_id="102476651" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="11" glaux_id="102476652" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="COORD" head="0" />
+    <word id="12" glaux_id="102476653" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="17" />
+    <word id="13" glaux_id="102476654" form="ἐπὶ" lemma="ἐπί" postag="r--------" relation="AuxP" head="17" />
+    <word id="14" glaux_id="102476655" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="16" />
+    <word id="15" glaux_id="102476656" form="ἀλλοτρίους" lemma="ἀλλότριος" postag="a-p---ma-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102476657" form="ἵππους" lemma="ἵππος" postag="n-p---ma-" relation="OBJ" head="13" />
+    <word id="17" glaux_id="102476658" form="ἀνέβαινον" lemma="ἀναβαίνω" postag="v1siia---" relation="PRED_CO" head="11" />
+    <word id="18" glaux_id="102476659" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149895" document_id="347">
+    <word id="1" glaux_id="102476660" form="νυνὶ" lemma="νυνί" postag="d--------" relation="ADV" head="12" />
+    <word id="2" glaux_id="102476661" form="δ’" lemma="δέ" postag="b--------" relation="AuxY" head="12" />
+    <word id="3" glaux_id="102476662" form="ἐπειδὴ" lemma="ἐπειδή" postag="c--------" relation="AuxC" head="12" />
+    <word id="4" glaux_id="102476663" form="τοιοῦτον" lemma="τοιοῦτος" postag="p-s---na-" relation="OBJ" head="7" />
+    <word id="5" glaux_id="102476664" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="6" />
+    <word id="6" glaux_id="102476665" form="δύναμαι" lemma="δύναμαι" postag="v1spim---" relation="ADV" head="3" />
+    <word id="7" glaux_id="102476666" form="κτήσασθαι" lemma="κτάομαι" postag="v--anm---" relation="OBJ" head="6" />
+    <word id="8" glaux_id="102476667" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="9" glaux_id="102476668" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="11" />
+    <word id="10" glaux_id="102476669" form="ἀλλοτρίοις" lemma="ἀλλότριος" postag="a-p---md-" relation="ATR" head="11" />
+    <word id="11" glaux_id="102476670" form="ἵπποις" lemma="ἵππος" postag="n-p---md-" relation="OBJ" head="13" />
+    <word id="12" glaux_id="102476671" form="ἀναγκάζομαι" lemma="ἀναγκάζω" postag="v1spim---" relation="PRED" head="0" />
+    <word id="13" glaux_id="102476672" form="χρῆσθαι" lemma="χράω" postag="v--pnm---" relation="OBJ" head="12" />
+    <word id="14" glaux_id="102476673" form="πολλάκις" lemma="πολλάκις" postag="d--------" relation="ADV" head="12" />
+    <word id="15" glaux_id="102476674" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149896" document_id="347">
+    <word id="1" glaux_id="102476675" form="καίτοι" lemma="καίτοι" postag="g--------" relation="AuxY" head="5" />
+    <word id="2" glaux_id="102476676" form="πῶς" lemma="πῶς" postag="d--------" relation="ADV" head="5" />
+    <word id="3" glaux_id="102476677" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="4" />
+    <word id="4" glaux_id="102476678" form="ἄτοπόν" lemma="ἄτοπος" postag="a-s---nn-" relation="PNOM" head="5" />
+    <word id="5" glaux_id="102476679" form="ἐστιν" lemma="εἰμί" postag="v3spia---" relation="PRED" head="0" />
+    <word id="6" glaux_id="102476680" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102476681" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="8" />
+    <word id="8" glaux_id="102476682" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="5" />
+    <word id="9" glaux_id="102476683" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102476684" form="τοῦτον" lemma="οὗτος" postag="p-s---ma-" relation="SBJ" head="21" />
+    <word id="11" glaux_id="102476685" form="ἄν" lemma="ἄν" postag="g--------" relation="AuxY" head="21" />
+    <word id="12" glaux_id="102476686" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="13" glaux_id="102476687" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="21" />
+    <word id="14" glaux_id="102476688" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="18" />
+    <word id="15" glaux_id="102476689" form="ἐπ’" lemma="ἐπί" postag="r--------" relation="AuxP" head="17" />
+    <word id="16" glaux_id="102476690" form="ἀστράβης" lemma="ἀστράβη" postag="n-s---fg-" relation="ADV" head="15" />
+    <word id="17" glaux_id="102476691" form="ὀχούμενον" lemma="ὀχέω" postag="v-sppmma-" relation="OBJ" head="18" />
+    <word id="18" glaux_id="102476692" form="ἑώρα" lemma="ὁράω" postag="v3siia---" relation="ADV" head="13" />
+    <word id="19" glaux_id="102476693" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="SBJ" head="17" />
+    <word id="20" glaux_id="102476694" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="21" glaux_id="102476695" form="σιωπᾶν" lemma="σιωπάω" postag="v--pna---" relation="SBJ_CO" head="5" />
+    <word id="22" glaux_id="102476696" form="(" lemma="(" postag="u--------" relation="AuxG" head="0" />
+    <word id="23" glaux_id="102476697" form="τί" lemma="τίς" postag="p-s---na-" relation="OBJ" head="27" />
+    <word id="24" glaux_id="102476698" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="27" />
+    <word id="25" glaux_id="102476699" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="27" />
+    <word id="26" glaux_id="102476700" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="27" />
+    <word id="27" glaux_id="102476701" form="ἔλεγεν" lemma="λέγω" postag="v3siia---" relation="ExD" head="0" />
+    <word id="28" glaux_id="102476702" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="29" glaux_id="102476703" form=")" lemma=")" postag="u--------" relation="AuxG" head="0" />
+    <word id="30" glaux_id="102476704" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="31" glaux_id="102476705" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="39" />
+    <word id="32" glaux_id="102476706" form="δ’" lemma="δέ" postag="b--------" relation="COORD" head="5" />
+    <word id="33" glaux_id="102476707" form="ἐπὶ" lemma="ἐπί" postag="r--------" relation="AuxP" head="37" />
+    <word id="34" glaux_id="102476708" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="36" />
+    <word id="35" glaux_id="102476709" form="ᾐτημένους" lemma="αἰτέω" postag="v-prpmma-" relation="ATR" head="36" />
+    <word id="36" glaux_id="102476710" form="ἵππους" lemma="ἵππος" postag="n-p---ma-" relation="OBJ" head="33" />
+    <word id="37" glaux_id="102476711" form="ἀναβαίνω" lemma="ἀναβαίνω" postag="v1spia---" relation="ADV" head="31" />
+    <word id="38" glaux_id="102476712" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="39" glaux_id="102476713" form="πειρᾶσθαι" lemma="πειράω" postag="v--pnm---" relation="SBJ_CO" head="32" />
+    <word id="40" glaux_id="102476714" form="πείθειν" lemma="πείθω" postag="v--pna---" relation="OBJ" head="39" />
+    <word id="41" glaux_id="102476715" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="OBJ" head="40" />
+    <word id="42" glaux_id="102476716" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="40" />
+    <word id="43" glaux_id="102476717" form="δυνατός" lemma="δυνατός" postag="a-s---mn-" relation="PNOM" head="44" />
+    <word id="44" glaux_id="102476718" form="εἰμι" lemma="εἰμί" postag="v1spia---" relation="OBJ" head="42" />
+    <word id="45" glaux_id="102476719" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149897" document_id="347">
+    <word id="1" glaux_id="102476720" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="22" />
+    <word id="2" glaux_id="102476721" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="22" />
+    <word id="3" glaux_id="102476722" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="22" />
+    <word id="4" glaux_id="102476723" form="δυοῖν" lemma="δύο" postag="m-d----d-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102476724" form="βακτηρίαιν" lemma="βακτηρία" postag="n-d---fd-" relation="OBJ" head="6" />
+    <word id="6" glaux_id="102476725" form="χρῶμαι" lemma="χράω" postag="v1spim---" relation="ADV" head="2" />
+    <word id="7" glaux_id="102476726" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476727" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="9" />
+    <word id="9" glaux_id="102476728" form="ἄλλων" lemma="ἄλλος" postag="p-p---mg-" relation="SBJ" head="11" />
+    <word id="10" glaux_id="102476729" form="μιᾷ" lemma="εἷς" postag="m-s---fd-" relation="OBJ" head="11" />
+    <word id="11" glaux_id="102476730" form="χρωμένων" lemma="χράω" postag="v-pppmmg-" relation="ADV" head="6" />
+    <word id="12" glaux_id="102476731" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="13" glaux_id="102476732" form="μὴ" lemma="μή" postag="d--------" relation="AuxZ" head="14" />
+    <word id="14" glaux_id="102476733" form="κατηγορεῖν" lemma="κατηγορέω" postag="v--pna---" relation="SBJ" head="22" />
+    <word id="15" glaux_id="102476734" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="14" />
+    <word id="16" glaux_id="102476735" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="17" />
+    <word id="17" glaux_id="102476736" form="τοῦτο" lemma="οὗτος" postag="p-s---nn-" relation="SBJ" head="20" />
+    <word id="18" glaux_id="102476737" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="19" />
+    <word id="19" glaux_id="102476738" form="δυναμένων" lemma="δύναμαι" postag="v-pppmmg-" relation="PNOM" head="20" />
+    <word id="20" glaux_id="102476739" form="ἐστιν" lemma="εἰμί" postag="v3spia---" relation="OBJ" head="15" />
+    <word id="21" glaux_id="102476740" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="22" glaux_id="1000017717" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149898" document_id="347">
+    <word id="1" glaux_id="102476741" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="9" />
+    <word id="2" glaux_id="102476742" form="δ’" lemma="δέ" postag="b--------" relation="AuxY" head="17" />
+    <word id="3" glaux_id="102476743" form="ἐπὶ" lemma="ἐπί" postag="r--------" relation="AuxP" head="6" />
+    <word id="4" glaux_id="102476744" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102476745" form="ἵππους" lemma="ἵππος" postag="n-p---ma-" relation="OBJ" head="3" />
+    <word id="6" glaux_id="102476746" form="ἀναβαίνω" lemma="ἀναβαίνω" postag="v1spia---" relation="OBJ" head="1" />
+    <word id="7" glaux_id="102476747" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476748" form="τεκμηρίῳ" lemma="τεκμήριον" postag="n-s---nd-" relation="OCOMP" head="9" />
+    <word id="9" glaux_id="102476749" form="χρῆσθαι" lemma="χράω" postag="v--pnm---" relation="SBJ" head="17" />
+    <word id="10" glaux_id="102476750" form="πρὸς" lemma="πρός" postag="r--------" relation="AuxP" head="9" />
+    <word id="11" glaux_id="102476751" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="ADV" head="10" />
+    <word id="12" glaux_id="102476752" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="8" />
+    <word id="13" glaux_id="102476753" form="εἰμὶ" lemma="εἰμί" postag="v1spia---" relation="ATR" head="12" />
+    <word id="14" glaux_id="102476754" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="15" />
+    <word id="15" glaux_id="102476755" form="δυναμένων" lemma="δύναμαι" postag="v-pppmmg-" relation="PNOM" head="13" />
+    <word id="16" glaux_id="102476756" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="17" glaux_id="1000017718" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149899" document_id="347">
+    <word id="1" glaux_id="102476757" form="οἷς" lemma="ὅς" postag="p-p---nd-" relation="ATR" head="7" />
+    <word id="2" glaux_id="102476758" form="ἐγώ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="8" />
+    <word id="3" glaux_id="102476759" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="8" />
+    <word id="4" glaux_id="102476760" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="6" />
+    <word id="5" glaux_id="102476761" form="αὐτὴν" lemma="αὐτός" postag="p-s---fa-" relation="ATR" head="6" />
+    <word id="6" glaux_id="102476762" form="αἰτίαν" lemma="αἰτία" postag="n-s---fa-" relation="ADV" head="3" />
+    <word id="7" glaux_id="102476763" form="ἀμφοτέροις" lemma="ἀμφότερος" postag="a-p---nd-" relation="OBJ" head="8" />
+    <word id="8" glaux_id="102476764" form="χρῶμαι" lemma="χράω" postag="v1spim---" relation="PRED" head="0" />
+    <word id="9" glaux_id="102476765" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149900" document_id="347">
+    <word id="1" glaux_id="102476766" form="τοσοῦτον" lemma="τοσοῦτος" postag="p-s---na-" relation="ADV" head="3" />
+    <word id="2" glaux_id="102476767" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="3" />
+    <word id="3" glaux_id="102476768" form="διενήνοχεν" lemma="διαφέρω" postag="v3sria---" relation="PRED" head="0" />
+    <word id="4" glaux_id="102476769" form="ἀναισχυντίᾳ" lemma="ἀναισχυντία" postag="n-s---fd-" relation="ADV" head="3" />
+    <word id="5" glaux_id="102476770" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="7" />
+    <word id="6" glaux_id="102476771" form="ἁπάντων" lemma="ἅπας" postag="a-p---mg-" relation="ATR" head="7" />
+    <word id="7" glaux_id="102476772" form="ἀνθρώπων" lemma="ἄνθρωπος" postag="n-p---mg-" relation="OBJ" head="3" />
+    <word id="8" glaux_id="102476773" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="9" glaux_id="102476774" form="ὥστε" lemma="ὥστε" postag="c--------" relation="AuxC" head="3" />
+    <word id="10" glaux_id="102476775" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="OBJ" head="12" />
+    <word id="11" glaux_id="102476776" form="πειρᾶται" lemma="πειράω" postag="v3spim---" relation="ADV" head="9" />
+    <word id="12" glaux_id="102476777" form="πείθειν" lemma="πείθω" postag="v--pna---" relation="OBJ" head="11" />
+    <word id="13" glaux_id="102476778" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="14" glaux_id="102476779" form="τοσούτους" lemma="τοσοῦτος" postag="p-p---ma-" relation="PNOM" head="15" />
+    <word id="15" glaux_id="102476780" form="ὄντας" lemma="εἰμί" postag="v-pppama-" relation="ADV" head="10" />
+    <word id="16" glaux_id="102476781" form="εἷς" lemma="εἷς" postag="m-s---mn-" relation="PNOM" head="17" />
+    <word id="17" glaux_id="102476782" form="ὤν" lemma="εἰμί" postag="v-sppamn-" relation="ADV" head="11" />
+    <word id="18" glaux_id="102476783" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102476784" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="12" />
+    <word id="20" glaux_id="102476785" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="21" />
+    <word id="21" glaux_id="102476786" form="εἰμὶ" lemma="εἰμί" postag="v1spia---" relation="OBJ" head="19" />
+    <word id="22" glaux_id="102476787" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="23" />
+    <word id="23" glaux_id="102476788" form="ἀδυνάτων" lemma="ἀδύνατος" postag="a-p---mg-" relation="PNOM" head="21" />
+    <word id="24" glaux_id="102476789" form="ἐγώ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="21" />
+    <word id="25" glaux_id="102476790" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149901" document_id="347">
+    <word id="1" glaux_id="102476791" form="καίτοι" lemma="καίτοι" postag="g--------" relation="AuxY" head="13" />
+    <word id="2" glaux_id="102476792" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="13" />
+    <word id="3" glaux_id="102476793" form="τοῦτο" lemma="οὗτος" postag="p-s---na-" relation="OBJ" head="4" />
+    <word id="4" glaux_id="102476794" form="πείσει" lemma="πείθω" postag="v3sfia---" relation="ADV" head="2" />
+    <word id="5" glaux_id="102476795" form="τινὰς" lemma="τις" postag="p-p---ca-" relation="OBJ" head="4" />
+    <word id="6" glaux_id="102476796" form="ὑμῶν" lemma="σύ" postag="p2p---cg-" relation="ATR" head="5" />
+    <word id="7" glaux_id="102476797" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476798" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="9" />
+    <word id="9" glaux_id="102476799" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="13" />
+    <word id="10" glaux_id="102476800" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="11" glaux_id="102476801" form="τί" lemma="τίς" postag="p-s---nn-" relation="SBJ" head="13" />
+    <word id="12" glaux_id="102476802" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="SBJ" head="14" />
+    <word id="13" glaux_id="102476803" form="κωλύει" lemma="κωλύω" postag="v3spia---" relation="PRED" head="0" />
+    <word id="14" glaux_id="102476804" form="κληροῦσθαι" lemma="κληρόω" postag="v--pnm---" relation="OBJ_CO" head="19" />
+    <word id="15" glaux_id="102476805" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="17" />
+    <word id="16" glaux_id="102476806" form="ἐννέα" lemma="ἐννέα" postag="m--------" relation="ATR" head="17" />
+    <word id="17" glaux_id="102476807" form="ἀρχόντων" lemma="ἄρχων" postag="n-p---mg-" relation="ATR" head="36" />
+    <word id="18" glaux_id="102476808" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102476809" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="13" />
+    <word id="20" glaux_id="102476810" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="SBJ" head="30" />
+    <word id="21" glaux_id="102476811" form="ἐμοῦ" lemma="ἐγώ" postag="p1s---cg-" relation="OBJ" head="23" />
+    <word id="22" glaux_id="102476812" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="30" />
+    <word id="23" glaux_id="102476813" form="ἀφελέσθαι" lemma="ἀφαιρέω" postag="v--anm---" relation="OBJ_CO" head="30" />
+    <word id="24" glaux_id="102476814" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="25" />
+    <word id="25" glaux_id="102476815" form="ὀβολὸν" lemma="ὀβολός" postag="n-s---ma-" relation="OBJ" head="23" />
+    <word id="26" glaux_id="102476816" form="ὡς" lemma="ὡς" postag="d--------" relation="AuxZ" head="27" />
+    <word id="27" glaux_id="102476817" form="ὑγιαίνοντος" lemma="ὑγιαίνω" postag="v-sppamg-" relation="ADV" head="21" />
+    <word id="28" glaux_id="102476818" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="29" glaux_id="102476819" form="τούτῳ" lemma="οὗτος" postag="p-s---md-" relation="ADV" head="31" />
+    <word id="30" glaux_id="102476820" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="19" />
+    <word id="31" glaux_id="102476821" form="ψηφίσασθαι" lemma="ψηφίζω" postag="v--anm---" relation="OBJ_CO" head="30" />
+    <word id="32" glaux_id="102476822" form="πάντας" lemma="πᾶς" postag="a-p---ma-" relation="ATR" head="20" />
+    <word id="33" glaux_id="102476823" form="ὡς" lemma="ὡς" postag="d--------" relation="AuxZ" head="34" />
+    <word id="34" glaux_id="102476824" form="ἀναπήρῳ" lemma="ἀνάπηρος" postag="a-s---md-" relation="ADV" head="29" />
+    <word id="35" glaux_id="102476825" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="36" glaux_id="1000017719" form="E" lemma="E" postag="z--------" relation="ADV" head="14" artificial="elliptic" />
+  </sentence>
+  <sentence id="149902" document_id="347">
+    <word id="1" glaux_id="102476826" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="10" />
+    <word id="2" glaux_id="102476827" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="15" />
+    <word id="3" glaux_id="102476828" form="δήπου" lemma="δήπου" postag="d--------" relation="AuxZ" head="15" />
+    <word id="4" glaux_id="102476829" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102476830" form="αὐτὸν" lemma="αὐτός" postag="p-s---ma-" relation="OBJ" head="10" />
+    <word id="6" glaux_id="102476831" form="ὑμεῖς" lemma="σύ" postag="p2p---cn-" relation="SBJ" head="10" />
+    <word id="7" glaux_id="102476832" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="15" />
+    <word id="8" glaux_id="102476833" form="ὡς" lemma="ὡς" postag="d--------" relation="AuxZ" head="9" />
+    <word id="9" glaux_id="102476834" form="δυνάμενον" lemma="δύναμαι" postag="v-sppmma-" relation="ADV" head="5" />
+    <word id="10" glaux_id="102476835" form="ἀφαιρήσεσθε" lemma="ἀφαιρέω" postag="v2pfim---" relation="PRED_CO" head="15" />
+    <word id="11" glaux_id="102476836" form="τὸ" lemma="ὁ" postag="l-s---na-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102476837" form="διδόμενον" lemma="δίδωμι" postag="v-sppmna-" relation="OBJ" head="10" />
+    <word id="13" glaux_id="102476838" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="14" glaux_id="102476839" form="οἱ" lemma="ὁ" postag="l-p---mn-" relation="ATR" head="16" />
+    <word id="15" glaux_id="102476840" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="16" glaux_id="102476841" form="θεσμοθέται" lemma="θεσμοθέτης" postag="n-p---mn-" relation="SBJ" head="21" />
+    <word id="17" glaux_id="102476842" form="ὡς" lemma="ὡς" postag="d--------" relation="AuxZ" head="19" />
+    <word id="18" glaux_id="102476843" form="ἀδύνατον" lemma="ἀδύνατος" postag="a-s---ma-" relation="PNOM" head="19" />
+    <word id="19" glaux_id="102476844" form="ὄντα" lemma="εἰμί" postag="v-sppama-" relation="ADV" head="20" />
+    <word id="20" glaux_id="102476845" form="κληροῦσθαι" lemma="κληρόω" postag="v--pnm---" relation="OBJ" head="21" />
+    <word id="21" glaux_id="102476846" form="κωλύσουσιν" lemma="κωλύω" postag="v3pfia---" relation="PRED_CO" head="15" />
+    <word id="22" glaux_id="102476847" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="23" glaux_id="1000017721" form="E" lemma="E" postag="z--------" relation="ATR" head="24" artificial="elliptic" />
+    <word id="24" glaux_id="1000017720" form="E" lemma="E" postag="z--------" relation="SBJ" head="20" artificial="elliptic" />
+  </sentence>
+  <sentence id="149903" document_id="347">
+    <word id="1" glaux_id="102476848" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="AuxY" head="13" />
+    <word id="2" glaux_id="102476849" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="13" />
+    <word id="3" glaux_id="102476850" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="9" />
+    <word id="4" glaux_id="102476851" form="-τε" lemma="τε" postag="b--------" relation="AuxY" head="9" />
+    <word id="5" glaux_id="102476852" form="ὑμεῖς" lemma="σύ" postag="p2p---cn-" relation="SBJ" head="9" />
+    <word id="6" glaux_id="102476853" form="τούτῳ" lemma="οὗτος" postag="p-s---md-" relation="ADV" head="8" />
+    <word id="7" glaux_id="102476854" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="10" />
+    <word id="8" glaux_id="102476855" form="αὐτὴν" lemma="αὐτός" postag="p-s---fa-" relation="ATR" head="10" />
+    <word id="9" glaux_id="102476856" form="ἔχετε" lemma="ἔχω" postag="v2ppia---" relation="PRED_CO" head="13" />
+    <word id="10" glaux_id="102476857" form="γνώμην" lemma="γνώμη" postag="n-s---fa-" relation="OBJ" head="9" />
+    <word id="11" glaux_id="102476858" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="12" glaux_id="102476859" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="18" />
+    <word id="13" glaux_id="102476860" form="-θ’" lemma="τε" postag="b--------" relation="COORD" head="0" />
+    <word id="14" glaux_id="102476861" form="οὗτος" lemma="οὗτος" postag="p-s---mn-" relation="SBJ" head="18" />
+    <word id="15" glaux_id="102476862" form="εὖ" lemma="εὖ" postag="d--------" relation="ADV" head="16" />
+    <word id="16" glaux_id="102476863" form="ποιῶν" lemma="ποιέω" postag="v-sppamn-" relation="ADV" head="18" />
+    <word id="17" glaux_id="102476864" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="18" glaux_id="1000017722" form="E" lemma="E" postag="z--------" relation="PRED_CO" head="13" artificial="elliptic" />
+  </sentence>
+  <sentence id="149904" document_id="347">
+    <word id="1" glaux_id="102476865" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="SBJ" head="11" />
+    <word id="2" glaux_id="102476866" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="11" />
+    <word id="3" glaux_id="102476867" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="11" />
+    <word id="4" glaux_id="102476868" form="ὥσπερ" lemma="ὥσπερ" postag="d--------" relation="AuxZ" head="8" />
+    <word id="5" glaux_id="102476869" form="ἐπικλήρου" lemma="ἐπίκληρος" postag="n-s---fg-" relation="PNOM" head="8" />
+    <word id="6" glaux_id="102476870" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="7" />
+    <word id="7" glaux_id="102476871" form="συμφορᾶς" lemma="συμφορά" postag="n-s---fg-" relation="SBJ" head="8" />
+    <word id="8" glaux_id="102476872" form="οὔσης" lemma="εἰμί" postag="v-sppafg-" relation="ADV" head="9" />
+    <word id="9" glaux_id="102476873" form="ἀμφισβητήσων" lemma="ἀμφισβητέω" postag="v-sfpamn-" relation="ADV" head="10" />
+    <word id="10" glaux_id="102476874" form="ἥκει" lemma="ἥκω" postag="v3spia---" relation="PRED_CO" head="11" />
+    <word id="11" glaux_id="102476875" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="0" />
+    <word id="12" glaux_id="102476876" form="πειρᾶται" lemma="πειράω" postag="v3spim---" relation="PRED_CO" head="11" />
+    <word id="13" glaux_id="102476877" form="πείθειν" lemma="πείθω" postag="v--pna---" relation="OBJ" head="12" />
+    <word id="14" glaux_id="102476878" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="OBJ" head="13" />
+    <word id="15" glaux_id="102476879" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="13" />
+    <word id="16" glaux_id="102476880" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="17" />
+    <word id="17" glaux_id="102476881" form="εἰμὶ" lemma="εἰμί" postag="v1spia---" relation="OBJ" head="15" />
+    <word id="18" glaux_id="102476882" form="τοιοῦτος" lemma="τοιοῦτος" postag="p-s---mn-" relation="PNOM" head="17" />
+    <word id="19" glaux_id="102476883" form="οἷον" lemma="οἷον" postag="c--------" relation="AuxC" head="17" />
+    <word id="20" glaux_id="102476884" form="ὑμεῖς" lemma="σύ" postag="p2p---cn-" relation="SBJ" head="21" />
+    <word id="21" glaux_id="102476885" form="ὁρᾶτε" lemma="ὁράω" postag="v2ppia---" relation="ADV" head="19" />
+    <word id="22" glaux_id="102476886" form="πάντες" lemma="πᾶς" postag="a-p---mn-" relation="ATR" head="20" />
+    <word id="23" glaux_id="102476887" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149905" document_id="347">
+    <word id="1" glaux_id="102476888" form="ὑμεῖς" lemma="σύ" postag="p2p---cn-" relation="SBJ" head="12" />
+    <word id="2" glaux_id="102476889" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="12" />
+    <word id="3" glaux_id="102476890" form="(" lemma="(" postag="u--------" relation="AuxG" head="0" />
+    <word id="4" glaux_id="102476891" form="ὃ" lemma="ὅς" postag="p-s---nn-" relation="SBJ" head="9" />
+    <word id="5" glaux_id="102476892" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="7" />
+    <word id="6" glaux_id="102476893" form="εὖ" lemma="εὖ" postag="d--------" relation="ADV" head="7" />
+    <word id="7" glaux_id="102476894" form="φρονούντων" lemma="φρονέω" postag="v-pppamg-" relation="ATR" head="8" />
+    <word id="8" glaux_id="102476895" form="ἔργον" lemma="ἔργον" postag="n-s---nn-" relation="PNOM" head="9" />
+    <word id="9" glaux_id="102476896" form="ἐστί" lemma="εἰμί" postag="v3spia---" relation="ExD" head="0" />
+    <word id="10" glaux_id="102476897" form=")" lemma=")" postag="u--------" relation="AuxG" head="0" />
+    <word id="11" glaux_id="102476898" form="μᾶλλον" lemma="μάλα" postag="d-------c" relation="ADV" head="12" />
+    <word id="12" glaux_id="102476899" form="πιστεύετε" lemma="πιστεύω" postag="v2ppma---" relation="PRED" head="0" />
+    <word id="13" glaux_id="102476900" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="16" />
+    <word id="14" glaux_id="102476901" form="ὑμετέροις" lemma="ὑμέτερος" postag="a-p---md-" relation="ATR" head="16" />
+    <word id="15" glaux_id="102476902" form="αὐτῶν" lemma="αὐτός" postag="p-p---mg-" relation="ATR" head="14" />
+    <word id="16" glaux_id="102476903" form="ὀφθαλμοῖς" lemma="ὀφθαλμός" postag="n-p---md-" relation="OBJ" head="12" />
+    <word id="17" glaux_id="102476904" form="ἢ" lemma="ἤ" postag="c--------" relation="AuxC" head="11" />
+    <word id="18" glaux_id="102476905" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="20" />
+    <word id="19" glaux_id="102476906" form="τούτου" lemma="οὗτος" postag="p-s---mg-" relation="ATR" head="20" />
+    <word id="20" glaux_id="102476907" form="λόγοις" lemma="λόγος" postag="n-p---md-" relation="ADV" head="17" />
+    <word id="21" glaux_id="102476908" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149906" document_id="347">
+    <word id="1" glaux_id="102476909" form="λέγει" lemma="λέγω" postag="v3spia---" relation="PRED" head="0" />
+    <word id="2" glaux_id="102476910" form="δ’" lemma="δέ" postag="b--------" relation="AuxY" head="1" />
+    <word id="3" glaux_id="102476911" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="1" />
+    <word id="4" glaux_id="102476912" form="ὑβριστής" lemma="ὑβριστής" postag="n-s---mn-" relation="PNOM_CO" head="8" />
+    <word id="5" glaux_id="102476913" form="εἰμι" lemma="εἰμί" postag="v1spia---" relation="OBJ" head="3" />
+    <word id="6" glaux_id="102476914" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="8" />
+    <word id="7" glaux_id="102476915" form="βίαιος" lemma="βίαιος" postag="a-s---mn-" relation="PNOM_CO" head="8" />
+    <word id="8" glaux_id="102476916" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="5" />
+    <word id="9" glaux_id="102476917" form="λίαν" lemma="λίαν" postag="d--------" relation="ADV" head="10" />
+    <word id="10" glaux_id="102476918" form="ἀσελγῶς" lemma="ἀσελγής" postag="d--------" relation="ADV" head="11" />
+    <word id="11" glaux_id="102476919" form="διακείμενος" lemma="διάκειμαι" postag="v-sppmmn-" relation="PNOM_CO" head="8" />
+    <word id="12" glaux_id="102476920" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="13" glaux_id="102476921" form="ὥσπερ" lemma="ὥσπερ" postag="c--------" relation="AuxC" head="1" />
+    <word id="14" glaux_id="102476922" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="35" />
+    <word id="15" glaux_id="102476923" form="φοβερῶς" lemma="φοβερός" postag="d--------" relation="ADV" head="16" />
+    <word id="16" glaux_id="102476924" form="ὀνομάσειε" lemma="ὀνομάζω" postag="v3saoa---" relation="ADV" head="14" />
+    <word id="17" glaux_id="102476925" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="18" glaux_id="102476926" form="μέλλων" lemma="μέλλω" postag="v-sppamn-" relation="ADV_CO" head="22" />
+    <word id="19" glaux_id="102476927" form="ἀληθῆ" lemma="ἀληθής" postag="a-p---na-" relation="OBJ" head="20" />
+    <word id="20" glaux_id="102476928" form="λέγειν" lemma="λέγω" postag="v--pna---" relation="OBJ" head="18" />
+    <word id="21" glaux_id="102476929" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="22" glaux_id="102476930" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="COORD" head="16" />
+    <word id="23" glaux_id="102476931" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="33" />
+    <word id="24" glaux_id="102476932" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="25" glaux_id="102476933" form="ἐὰν" lemma="ἐάν" postag="c--------" relation="AuxC" head="33" />
+    <word id="26" glaux_id="102476934" form="πάνυ" lemma="πάνυ" postag="d--------" relation="ADV" head="27" />
+    <word id="27" glaux_id="102476935" form="πραόνως" lemma="πραόνως" postag="d--------" relation="ADV" head="30" />
+    <word id="28" glaux_id="102476936" form="μη" lemma="μή" postag="d--------" relation="AuxZ" head="30" />
+    <word id="29" glaux_id="102476937" form="-δὲ" lemma="δέ" postag="b--------" relation="MWE" head="28" />
+    <word id="30" glaux_id="102476938" form="ψεύδηται" lemma="ψεύδω" postag="v3spsm---" relation="ADV" head="25" />
+    <word id="31" glaux_id="102476939" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="32" glaux_id="102476940" form="ταῦτα" lemma="οὗτος" postag="p-p---na-" relation="OBJ" head="33" />
+    <word id="33" glaux_id="102476941" form="ποιήσων" lemma="ποιέω" postag="v-sfpamn-" relation="ADV_CO" head="22" />
+    <word id="34" glaux_id="102476942" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="35" glaux_id="1000017723" form="E" lemma="E" postag="z--------" relation="ADV" head="13" artificial="elliptic" />
+  </sentence>
+  <sentence id="149907" document_id="347">
+    <word id="1" glaux_id="102476943" form="ἐγὼ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="9" />
+    <word id="2" glaux_id="102476944" form="δ’" lemma="δέ" postag="b--------" relation="AuxY" head="9" />
+    <word id="3" glaux_id="102476945" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="SBJ" head="11" />
+    <word id="4" glaux_id="102476946" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="5" glaux_id="102476947" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="6" />
+    <word id="6" glaux_id="102476948" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="9" />
+    <word id="7" glaux_id="102476949" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102476950" form="σαφῶς" lemma="σαφής" postag="d--------" relation="ADV" head="11" />
+    <word id="9" glaux_id="102476951" form="οἶμαι" lemma="οἴομαι" postag="v1spim---" relation="PRED" head="0" />
+    <word id="10" glaux_id="102476952" form="δεῖν" lemma="δέω" postag="v--pna---" relation="OBJ" head="9" />
+    <word id="11" glaux_id="102476953" form="διαγιγνώσκειν" lemma="διαγιγνώσκω" postag="v--pna---" relation="SBJ" head="10" />
+    <word id="12" glaux_id="102476954" form="οἷς" lemma="ὅς" postag="p-p---md-" relation="OBJ" head="14" />
+    <word id="13" glaux_id="102476955" form="τ’" lemma="τε" postag="b--------" relation="AuxY" head="19" />
+    <word id="14" glaux_id="102476956" form="ἐγχωρεῖ" lemma="ἐγχωρέω" postag="v3spia---" relation="OBJ_CO" head="19" />
+    <word id="15" glaux_id="102476957" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102476958" form="ἀνθρώπων" lemma="ἄνθρωπος" postag="n-p---mg-" relation="ATR" head="12" />
+    <word id="17" glaux_id="102476959" form="ὑβρισταῖς" lemma="ὑβριστής" postag="n-p---md-" relation="PNOM" head="18" />
+    <word id="18" glaux_id="102476960" form="εἶναι" lemma="εἰμί" postag="v--pna---" relation="SBJ" head="19" />
+    <word id="19" glaux_id="102476961" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="11" />
+    <word id="20" glaux_id="102476962" form="οἷς" lemma="ὅς" postag="p-p---md-" relation="OBJ" head="22" />
+    <word id="21" glaux_id="102476963" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="22" />
+    <word id="22" glaux_id="102476964" form="προσήκει" lemma="προσήκω" postag="v3spia---" relation="OBJ_CO" head="19" />
+    <word id="23" glaux_id="102476965" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149908" document_id="347">
+    <word id="1" glaux_id="102476966" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="5" />
+    <word id="2" glaux_id="102476967" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="20" />
+    <word id="3" glaux_id="102476968" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="4" />
+    <word id="4" glaux_id="102476969" form="πενομένους" lemma="πένομαι" postag="v-pppmma-" relation="SBJ_CO" head="5" />
+    <word id="5" glaux_id="102476970" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="12" />
+    <word id="6" glaux_id="102476971" form="λίαν" lemma="λίαν" postag="d--------" relation="ADV" head="7" />
+    <word id="7" glaux_id="102476972" form="ἀπόρως" lemma="ἄπορος" postag="d--------" relation="ADV" head="8" />
+    <word id="8" glaux_id="102476973" form="διακειμένους" lemma="διάκειμαι" postag="v-pppmma-" relation="SBJ_CO" head="5" />
+    <word id="9" glaux_id="102476974" form="ὑβρίζειν" lemma="ὑβρίζω" postag="v--pna---" relation="SBJ" head="20" />
+    <word id="10" glaux_id="102476975" form="εἰκός" lemma="ἔοικα" postag="v-srpann-" relation="PNOM" head="20" />
+    <word id="11" glaux_id="102476976" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="12" glaux_id="102476977" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="COORD" head="9" />
+    <word id="13" glaux_id="102476978" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="18" />
+    <word id="14" glaux_id="102476979" form="πολλῷ" lemma="πολύς" postag="a-s---nd-" relation="ADV" head="15" />
+    <word id="15" glaux_id="102476980" form="πλείω" lemma="πολύς" postag="a-p---nac" relation="OBJ" head="18" />
+    <word id="16" glaux_id="102476981" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102476982" form="ἀναγκαίων" lemma="ἀναγκαῖος" postag="a-p---ng-" relation="ADV" head="15" />
+    <word id="18" glaux_id="102476983" form="κεκτημένους" lemma="κτάομαι" postag="v-prpmma-" relation="SBJ_CO" head="12" />
+    <word id="19" glaux_id="102476984" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="20" glaux_id="1000017724" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149909" document_id="347">
+    <word id="1" glaux_id="102476985" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="7" />
+    <word id="2" glaux_id="102476986" form="-δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="9" />
+    <word id="3" glaux_id="102476987" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="7" />
+    <word id="4" glaux_id="102476988" form="ἀδυνάτους" lemma="ἀδύνατος" postag="a-p---ma-" relation="PNOM" head="7" />
+    <word id="5" glaux_id="102476989" form="τοῖς" lemma="ὁ" postag="l-p---nd-" relation="ATR" head="6" />
+    <word id="6" glaux_id="102476990" form="σώμασιν" lemma="σῶμα" postag="n-p---nd-" relation="ADV" head="4" />
+    <word id="7" glaux_id="102476991" form="ὄντας" lemma="εἰμί" postag="v-pppama-" relation="SBJ_CO" head="9" />
+    <word id="8" glaux_id="102476992" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="9" glaux_id="102476993" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="COORD" head="18" />
+    <word id="10" glaux_id="102476994" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="12" />
+    <word id="11" glaux_id="102476995" form="μάλιστα" lemma="μάλα" postag="d-------s" relation="ADV" head="12" />
+    <word id="12" glaux_id="102476996" form="πιστεύοντας" lemma="πιστεύω" postag="v-pppama-" relation="SBJ_CO" head="9" />
+    <word id="13" glaux_id="102476997" form="ταῖς" lemma="ὁ" postag="l-p---fd-" relation="ATR" head="15" />
+    <word id="14" glaux_id="102476998" form="αὑτῶν" lemma="ἑαυτοῦ" postag="p-p---mg-" relation="ATR" head="15" />
+    <word id="15" glaux_id="102476999" form="ῥώμαις" lemma="ῥώμη" postag="n-p---fd-" relation="OBJ" head="12" />
+    <word id="16" glaux_id="102477000" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="17" glaux_id="1000017725" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+    <word id="18" glaux_id="1000017727" form="E" lemma="E" postag="z--------" relation="SBJ" head="17" artificial="elliptic" />
+    <word id="19" glaux_id="1000017726" form="E" lemma="E" postag="z--------" relation="PNOM" head="17" artificial="elliptic" />
+  </sentence>
+  <sentence id="149910" document_id="347">
+    <word id="1" glaux_id="102477001" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="5" />
+    <word id="2" glaux_id="102477002" form="-δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="9" />
+    <word id="3" glaux_id="102477003" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="5" />
+    <word id="4" glaux_id="102477004" form="ἤδη" lemma="ἤδη" postag="d--------" relation="ADV" head="5" />
+    <word id="5" glaux_id="102477005" form="προβεβηκότας" lemma="προβαίνω" postag="v-prpama-" relation="SBJ_CO" head="9" />
+    <word id="6" glaux_id="102477006" form="τῇ" lemma="ὁ" postag="l-s---fd-" relation="ATR" head="7" />
+    <word id="7" glaux_id="102477007" form="ἡλικίᾳ" lemma="ἡλικία" postag="n-s---fd-" relation="ADV" head="5" />
+    <word id="8" glaux_id="102477008" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="9" glaux_id="102477009" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="COORD" head="19" />
+    <word id="10" glaux_id="102477010" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="13" />
+    <word id="11" glaux_id="102477011" form="ἔτι" lemma="ἔτι" postag="d--------" relation="ADV" head="12" />
+    <word id="12" glaux_id="102477012" form="νέους" lemma="νέος" postag="a-p---ma-" relation="SBJ_CO" head="13" />
+    <word id="13" glaux_id="102477013" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="9" />
+    <word id="14" glaux_id="102477014" form="νέαις" lemma="νέος" postag="a-p---fd-" relation="ATR" head="16" />
+    <word id="15" glaux_id="102477015" form="ταῖς" lemma="ὁ" postag="l-p---fd-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102477016" form="διανοίαις" lemma="διάνοια" postag="n-p---fd-" relation="OBJ" head="17" />
+    <word id="17" glaux_id="102477017" form="χρωμένους" lemma="χράω" postag="v-pppmma-" relation="SBJ_CO" head="13" />
+    <word id="18" glaux_id="102477018" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="19" glaux_id="1000017730" form="E" lemma="E" postag="z--------" relation="SBJ" head="20" artificial="elliptic" />
+    <word id="20" glaux_id="1000017729" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+    <word id="21" glaux_id="1000017728" form="E" lemma="E" postag="z--------" relation="PNOM" head="20" artificial="elliptic" />
+  </sentence>
+  <sentence id="149911" document_id="347">
+    <word id="1" glaux_id="102477019" form="οἱ" lemma="ὁ" postag="l-p---mn-" relation="ATR" head="4" />
+    <word id="2" glaux_id="102477020" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="12" />
+    <word id="3" glaux_id="102477021" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="12" />
+    <word id="4" glaux_id="102477022" form="πλούσιοι" lemma="πλούσιος" postag="a-p---mn-" relation="SBJ" head="7" />
+    <word id="5" glaux_id="102477023" form="τοῖς" lemma="ὁ" postag="l-p---nd-" relation="ATR" head="6" />
+    <word id="6" glaux_id="102477024" form="χρήμασιν" lemma="χρῆμα" postag="n-p---nd-" relation="ADV" head="7" />
+    <word id="7" glaux_id="102477025" form="ἐξωνοῦνται" lemma="ἐξωνέομαι" postag="v3ppim---" relation="PRED_CO" head="12" />
+    <word id="8" glaux_id="102477026" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="9" />
+    <word id="9" glaux_id="102477027" form="κινδύνους" lemma="κίνδυνος" postag="n-p---ma-" relation="OBJ" head="7" />
+    <word id="10" glaux_id="102477028" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="11" glaux_id="102477029" form="οἱ" lemma="ὁ" postag="l-p---mn-" relation="ATR" head="13" />
+    <word id="12" glaux_id="102477030" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="13" glaux_id="102477031" form="πένητες" lemma="πένης" postag="n-p---mn-" relation="SBJ" head="19" />
+    <word id="14" glaux_id="102477032" form="ὑπὸ" lemma="ὑπό" postag="r--------" relation="AuxP" head="19" />
+    <word id="15" glaux_id="102477033" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="17" />
+    <word id="16" glaux_id="102477034" form="παρούσης" lemma="πάρειμι" postag="v-sppafg-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102477035" form="ἀπορίας" lemma="ἀπορία" postag="n-s---fg-" relation="OBJ" head="14" />
+    <word id="18" glaux_id="102477036" form="σωφρονεῖν" lemma="σωφρονέω" postag="v--pna---" relation="OBJ" head="19" />
+    <word id="19" glaux_id="102477037" form="ἀναγκάζονται" lemma="ἀναγκάζω" postag="v3ppim---" relation="PRED_CO" head="12" />
+    <word id="20" glaux_id="102477038" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149912" document_id="347">
+    <word id="1" glaux_id="102477039" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="13" />
+    <word id="2" glaux_id="102477040" form="οἱ" lemma="ὁ" postag="l-p---mn-" relation="ATR" head="4" />
+    <word id="3" glaux_id="102477041" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="13" />
+    <word id="4" glaux_id="102477042" form="νέοι" lemma="νέος" postag="a-p---mn-" relation="SBJ" head="6" />
+    <word id="5" glaux_id="102477043" form="συγγνώμης" lemma="συγγνώμη" postag="n-s---fg-" relation="OBJ" head="7" />
+    <word id="6" glaux_id="102477044" form="ἀξιοῦνται" lemma="ἀξιόω" postag="v3ppim---" relation="PRED_CO" head="13" />
+    <word id="7" glaux_id="102477045" form="τυγχάνειν" lemma="τυγχάνω" postag="v--pna---" relation="OBJ" head="6" />
+    <word id="8" glaux_id="102477046" form="παρὰ" lemma="παρά" postag="r--------" relation="AuxP" head="7" />
+    <word id="9" glaux_id="102477047" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="10" />
+    <word id="10" glaux_id="102477048" form="πρεσβυτέρων" lemma="πρέσβυς" postag="a-p---mg-" relation="ADV" head="8" />
+    <word id="11" glaux_id="102477049" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="12" glaux_id="102477050" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="14" />
+    <word id="13" glaux_id="102477051" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="14" glaux_id="102477052" form="πρεσβυτέροις" lemma="πρέσβυς" postag="a-p---mdc" relation="OBJ" head="17" />
+    <word id="15" glaux_id="102477053" form="ἐξαμαρτάνουσιν" lemma="ἐξαμαρτάνω" postag="v-pppamd-" relation="ADV" head="14" />
+    <word id="16" glaux_id="102477054" form="ὁμοίως" lemma="ὅμοιος" postag="d--------" relation="ADV" head="17" />
+    <word id="17" glaux_id="102477055" form="ἐπιτιμῶσιν" lemma="ἐπιτιμάω" postag="v3ppia---" relation="PRED_CO" head="13" />
+    <word id="18" glaux_id="102477056" form="ἀμφότεροι" lemma="ἀμφότερος" postag="a-p---mn-" relation="SBJ" head="17" />
+    <word id="19" glaux_id="102477057" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149913" document_id="347">
+    <word id="1" glaux_id="102477058" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="17" />
+    <word id="2" glaux_id="102477059" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="4" />
+    <word id="3" glaux_id="102477060" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="17" />
+    <word id="4" glaux_id="102477061" form="ἰσχυροῖς" lemma="ἰσχυρός" postag="a-p---md-" relation="OBJ" head="5" />
+    <word id="5" glaux_id="102477062" form="ἐγχωρεῖ" lemma="ἐγχωρέω" postag="v3spia---" relation="PRED_CO" head="17" />
+    <word id="6" glaux_id="102477063" form="μηδὲν" lemma="μηδείς" postag="p-s---na-" relation="OBJ" head="8" />
+    <word id="7" glaux_id="102477064" form="αὐτοῖς" lemma="αὐτός" postag="p-p---md-" relation="ADV" head="8" />
+    <word id="8" glaux_id="102477065" form="πάσχουσιν" lemma="πάσχω" postag="v-pppamd-" relation="ADV" head="4" />
+    <word id="9" glaux_id="102477066" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102477067" form="οὓς" lemma="ὅς" postag="p-p---ma-" relation="OBJ" head="35" />
+    <word id="11" glaux_id="102477068" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="12" />
+    <word id="12" glaux_id="102477069" form="βουληθῶσιν" lemma="βούλομαι" postag="v3pasp---" relation="OBJ" head="14" />
+    <word id="13" glaux_id="102477070" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="14" glaux_id="102477071" form="ὑβρίζειν" lemma="ὑβρίζω" postag="v--pna---" relation="SBJ" head="5" />
+    <word id="15" glaux_id="102477072" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="16" glaux_id="102477073" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="18" />
+    <word id="17" glaux_id="102477074" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="18" glaux_id="102477075" form="ἀσθενέσιν" lemma="ἀσθενής" postag="a-p---md-" relation="OBJ" head="20" />
+    <word id="19" glaux_id="102477076" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="20" />
+    <word id="20" glaux_id="102477077" form="ἔστιν" lemma="εἰμί" postag="v3spia---" relation="PRED_CO" head="17" />
+    <word id="21" glaux_id="102477078" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="24" />
+    <word id="22" glaux_id="102477079" form="-τε" lemma="τε" postag="b--------" relation="AuxY" head="28" />
+    <word id="23" glaux_id="102477080" form="ὑβριζομένοις" lemma="ὑβρίζω" postag="v-pppmmd-" relation="ADV" head="24" />
+    <word id="24" glaux_id="102477081" form="ἀμύνεσθαι" lemma="ἀμύνω" postag="v--pnm---" relation="SBJ_CO" head="28" />
+    <word id="25" glaux_id="102477082" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="26" />
+    <word id="26" glaux_id="102477083" form="ὑπάρξαντας" lemma="ὑπάρχω" postag="v-papama-" relation="OBJ" head="24" />
+    <word id="27" glaux_id="102477084" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="29" />
+    <word id="28" glaux_id="102477085" form="-τε" lemma="τε" postag="b--------" relation="COORD" head="20" />
+    <word id="29" glaux_id="102477086" form="ὑβρίζειν" lemma="ὑβρίζω" postag="v--pna---" relation="SBJ_CO" head="28" />
+    <word id="30" glaux_id="102477087" form="βουλομένοις" lemma="βούλομαι" postag="v-pppmmd-" relation="ADV" head="29" />
+    <word id="31" glaux_id="102477088" form="περιγίγνεσθαι" lemma="περιγίγνομαι" postag="v--pnm---" relation="OBJ" head="30" />
+    <word id="32" glaux_id="102477089" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="33" />
+    <word id="33" glaux_id="102477090" form="ἀδικουμένων" lemma="ἀδικέω" postag="v-pppmmg-" relation="OBJ" head="31" />
+    <word id="34" glaux_id="102477091" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+    <word id="35" glaux_id="1000017731" form="E" lemma="E" postag="z--------" relation="OBJ" head="12" artificial="elliptic" />
+  </sentence>
+  <sentence id="149914" document_id="347">
+    <word id="1" glaux_id="102477092" form="ὥστε" lemma="ὥστε" postag="g--------" relation="AuxY" head="3" />
+    <word id="2" glaux_id="102477093" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="3" />
+    <word id="3" glaux_id="102477094" form="δοκεῖ" lemma="δοκέω" postag="v3spia---" relation="PRED" head="0" />
+    <word id="4" glaux_id="102477095" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102477096" form="κατήγορος" lemma="κατήγορος" postag="n-s---mn-" relation="SBJ" head="3" />
+    <word id="6" glaux_id="102477097" form="εἰπεῖν" lemma="λέγω" postag="v--ana---" relation="OBJ" head="3" />
+    <word id="7" glaux_id="102477098" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="6" />
+    <word id="8" glaux_id="102477099" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="10" />
+    <word id="9" glaux_id="102477100" form="ἐμῆς" lemma="ἐμός" postag="a-s---fg-" relation="ATR" head="10" />
+    <word id="10" glaux_id="102477101" form="ὕβρεως" lemma="ὕβρις" postag="n-s---fg-" relation="OBJ" head="7" />
+    <word id="11" glaux_id="102477102" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="12" />
+    <word id="12" glaux_id="102477103" form="σπουδάζων" lemma="σπουδάζω" postag="v-sppamn-" relation="ADV_CO" head="14" />
+    <word id="13" glaux_id="102477104" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="14" glaux_id="102477105" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="COORD" head="3" />
+    <word id="15" glaux_id="102477106" form="παίζων" lemma="παίζω" postag="v-sppamn-" relation="ADV_CO" head="14" />
+    <word id="16" glaux_id="102477107" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="17" glaux_id="102477108" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="21" />
+    <word id="18" glaux_id="102477109" form="-δ’" lemma="δέ" postag="b--------" relation="AuxY" head="21" />
+    <word id="19" glaux_id="102477110" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="OBJ" head="20" />
+    <word id="20" glaux_id="102477111" form="πεῖσαι" lemma="πείθω" postag="v--ana---" relation="OBJ" head="21" />
+    <word id="21" glaux_id="102477112" form="βουλόμενος" lemma="βούλομαι" postag="v-sppmmn-" relation="ADV_CO" head="26" />
+    <word id="22" glaux_id="102477113" form="ὡς" lemma="ὡς" postag="c--------" relation="AuxC" head="20" />
+    <word id="23" glaux_id="102477114" form="εἰμὶ" lemma="εἰμί" postag="v1spia---" relation="OBJ" head="22" />
+    <word id="24" glaux_id="102477115" form="τοιοῦτος" lemma="τοιοῦτος" postag="p-s---mn-" relation="PNOM" head="23" />
+    <word id="25" glaux_id="102477116" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="26" glaux_id="102477117" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="COORD" head="3" />
+    <word id="27" glaux_id="102477118" form="ἐμὲ" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="28" />
+    <word id="28" glaux_id="102477119" form="κωμῳδεῖν" lemma="κωμῳδέω" postag="v--pna---" relation="OBJ" head="29" />
+    <word id="29" glaux_id="102477120" form="βουλόμενος" lemma="βούλομαι" postag="v-sppmmn-" relation="ADV_CO" head="26" />
+    <word id="30" glaux_id="102477121" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="31" glaux_id="102477122" form="ὥσπερ" lemma="ὥσπερ" postag="d--------" relation="AuxZ" head="34" />
+    <word id="32" glaux_id="102477123" form="τι" lemma="τις" postag="p-s---na-" relation="OBJ" head="34" />
+    <word id="33" glaux_id="102477124" form="καλὸν" lemma="καλός" postag="a-s---na-" relation="ATR" head="32" />
+    <word id="34" glaux_id="102477125" form="ποιῶν" lemma="ποιέω" postag="v-sppamn-" relation="ADV" head="29" />
+    <word id="35" glaux_id="102477126" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149915" document_id="347">
+    <word id="1" glaux_id="102477127" form="ἔτι" lemma="ἔτι" postag="d--------" relation="ADV" head="5" />
+    <word id="2" glaux_id="102477128" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="5" />
+    <word id="3" glaux_id="102477129" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="5" />
+    <word id="4" glaux_id="102477130" form="συλλέγεσθαί" lemma="συλλέγω" postag="v--pnm---" relation="OBJ" head="5" />
+    <word id="5" glaux_id="102477131" form="φησιν" lemma="φημί" postag="v3spia---" relation="PRED" head="0" />
+    <word id="6" glaux_id="102477132" form="ἀνθρώπους" lemma="ἄνθρωπος" postag="n-p---ma-" relation="SBJ" head="4" />
+    <word id="7" glaux_id="102477133" form="ὡς" lemma="ὡς" postag="r--------" relation="AuxP" head="4" />
+    <word id="8" glaux_id="102477134" form="ἐμὲ" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="7" />
+    <word id="9" glaux_id="102477135" form="πονηροὺς" lemma="πονηρός" postag="a-p---ma-" relation="ATR_CO" head="10" />
+    <word id="10" glaux_id="102477136" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="6" />
+    <word id="11" glaux_id="102477137" form="πολλούς" lemma="πολύς" postag="a-p---ma-" relation="ATR_CO" head="10" />
+    <word id="12" glaux_id="102477138" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="13" glaux_id="102477139" form="οἳ" lemma="ὅς" postag="p-p---mn-" relation="SBJ" head="17" />
+    <word id="14" glaux_id="102477140" form="τὰ" lemma="ὁ" postag="l-p---na-" relation="OBJ" head="17" />
+    <word id="15" glaux_id="102477141" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="20" />
+    <word id="16" glaux_id="102477142" form="ἑαυτῶν" lemma="ἑαυτοῦ" postag="p-p---mg-" relation="ATR" head="14" />
+    <word id="17" glaux_id="102477143" form="ἀνηλώκασι" lemma="ἀναλίσκω" postag="v3pria---" relation="ATR_CO" head="20" />
+    <word id="18" glaux_id="102477144" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102477145" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="24" />
+    <word id="20" glaux_id="102477146" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="6" />
+    <word id="21" glaux_id="102477147" form="τὰ" lemma="ὁ" postag="l-p---na-" relation="ATR" head="22" />
+    <word id="22" glaux_id="102477148" form="σφέτερα" lemma="σφέτερος" postag="a-p---na-" relation="OBJ" head="23" />
+    <word id="23" glaux_id="102477149" form="σῴζειν" lemma="σῴζω" postag="v--pna---" relation="OBJ" head="24" />
+    <word id="24" glaux_id="102477150" form="βουλομένοις" lemma="βούλομαι" postag="v-pppmmd-" relation="OBJ" head="25" />
+    <word id="25" glaux_id="102477151" form="ἐπιβουλεύουσιν" lemma="ἐπιβουλεύω" postag="v3ppia---" relation="ATR_CO" head="20" />
+    <word id="26" glaux_id="102477152" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149916" document_id="347">
+    <word id="1" glaux_id="102477153" form="ὑμεῖς" lemma="σύ" postag="p2p---cn-" relation="SBJ" head="3" />
+    <word id="2" glaux_id="102477154" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="3" />
+    <word id="3" glaux_id="102477155" form="ἐνθυμήθητε" lemma="ἐνθυμέομαι" postag="v2pamp---" relation="PRED" head="0" />
+    <word id="4" glaux_id="102477156" form="πάντες" lemma="πᾶς" postag="a-p---mn-" relation="ATR" head="1" />
+    <word id="5" glaux_id="102477157" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="3" />
+    <word id="6" glaux_id="102477158" form="ταῦτα" lemma="οὗτος" postag="p-p---na-" relation="OBJ" head="7" />
+    <word id="7" glaux_id="102477159" form="λέγων" lemma="λέγω" postag="v-sppamn-" relation="ADV" head="10" />
+    <word id="8" glaux_id="102477160" form="οὐδὲν" lemma="οὐδείς" postag="p-s---na-" relation="ADV" head="10" />
+    <word id="9" glaux_id="102477161" form="ἐμοῦ" lemma="ἐγώ" postag="p1s---cg-" relation="OBJ_CO" head="19" />
+    <word id="10" glaux_id="102477162" form="κατηγορεῖ" lemma="κατηγορέω" postag="v3spia---" relation="OBJ" head="5" />
+    <word id="11" glaux_id="102477163" form="μᾶλλον" lemma="μάλα" postag="d-------c" relation="ADV" head="9" />
+    <word id="12" glaux_id="102477164" form="ἢ" lemma="ἤ" postag="c--------" relation="AuxC" head="11" />
+    <word id="13" glaux_id="102477165" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="14" />
+    <word id="14" glaux_id="102477166" form="ἄλλων" lemma="ἄλλος" postag="p-p---mg-" relation="OBJ" head="12" />
+    <word id="15" glaux_id="102477167" form="ὅσοι" lemma="ὅσος" postag="p-p---mn-" relation="SBJ" head="17" />
+    <word id="16" glaux_id="102477168" form="τέχνας" lemma="τέχνη" postag="n-p---fa-" relation="OBJ" head="17" />
+    <word id="17" glaux_id="102477169" form="ἔχουσιν" lemma="ἔχω" postag="v3ppia---" relation="ATR" head="14" />
+    <word id="18" glaux_id="102477170" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="23" />
+    <word id="19" glaux_id="102477171" form="-δὲ" lemma="δέ" postag="b--------" relation="COORD" head="10" />
+    <word id="20" glaux_id="102477172" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="23" />
+    <word id="21" glaux_id="102477173" form="ὡς" lemma="ὡς" postag="r--------" relation="AuxP" head="23" />
+    <word id="22" glaux_id="102477174" form="ἐμὲ" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="21" />
+    <word id="23" glaux_id="102477175" form="εἰσιόντων" lemma="εἰσέρχομαι" postag="v-pppamg-" relation="OBJ_CO" head="19" />
+    <word id="24" glaux_id="102477176" form="μᾶλλον" lemma="μάλα" postag="d-------c" relation="ADV" head="23" />
+    <word id="25" glaux_id="102477177" form="ἢ" lemma="ἤ" postag="c--------" relation="AuxC" head="24" />
+    <word id="26" glaux_id="102477178" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="OBJ" head="25" />
+    <word id="27" glaux_id="102477179" form="ὡς" lemma="ὡς" postag="r--------" relation="AuxP" head="26" />
+    <word id="28" glaux_id="102477180" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="30" />
+    <word id="29" glaux_id="102477181" form="ἄλλους" lemma="ἄλλος" postag="p-p---ma-" relation="ATR" head="30" />
+    <word id="30" glaux_id="102477182" form="δημιουργούς" lemma="δημιουργός" postag="n-p---ma-" relation="OBJ" head="27" />
+    <word id="31" glaux_id="102477183" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149917" document_id="347">
+    <word id="1" glaux_id="102477184" form="ἕκαστος" lemma="ἕκαστος" postag="a-s---mn-" relation="SBJ" head="4" />
+    <word id="2" glaux_id="102477185" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="4" />
+    <word id="3" glaux_id="102477186" form="ὑμῶν" lemma="σύ" postag="p2p---cg-" relation="ATR" head="1" />
+    <word id="4" glaux_id="102477187" form="εἴθισται" lemma="ἐθίζω" postag="v3srim---" relation="PRED_CO" head="38" />
+    <word id="5" glaux_id="102477188" form="προσφοιτᾶν" lemma="προσφοιτάω" postag="v--pna---" relation="OBJ" head="4" />
+    <word id="6" glaux_id="102477189" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="22" />
+    <word id="7" glaux_id="102477190" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="22" />
+    <word id="8" glaux_id="102477191" form="πρὸς" lemma="πρός" postag="r--------" relation="AuxP" head="22" />
+    <word id="9" glaux_id="102477192" form="μυροπώλιον" lemma="μυροπώλιον" postag="n-s---na-" relation="OBJ_CO" head="8" />
+    <word id="10" glaux_id="102477193" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="11" glaux_id="102477194" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="22" />
+    <word id="12" glaux_id="102477195" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="22" />
+    <word id="13" glaux_id="102477196" form="πρὸς" lemma="πρός" postag="r--------" relation="AuxP" head="22" />
+    <word id="14" glaux_id="102477197" form="κουρεῖον" lemma="κουρεῖον" postag="n-s---na-" relation="OBJ_CO" head="13" />
+    <word id="15" glaux_id="102477198" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="16" glaux_id="102477199" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="22" />
+    <word id="17" glaux_id="102477200" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="22" />
+    <word id="18" glaux_id="102477201" form="πρὸς" lemma="πρός" postag="r--------" relation="AuxP" head="22" />
+    <word id="19" glaux_id="102477202" form="σκυτοτομεῖον" lemma="σκυτοτομεῖον" postag="n-s---na-" relation="OBJ_CO" head="18" />
+    <word id="20" glaux_id="102477203" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="21" glaux_id="102477204" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="SBJ" head="25" />
+    <word id="22" glaux_id="102477205" form="δ’" lemma="δέ" postag="b--------" relation="COORD" head="5" />
+    <word id="23" glaux_id="102477206" form="ὅποι" lemma="ὅποι" postag="d--------" relation="ADV" head="25" />
+    <word id="24" glaux_id="102477207" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="25" />
+    <word id="25" glaux_id="102477208" form="τύχῃ" lemma="τυγχάνω" postag="v3sasa---" relation="OBJ_CO" head="22" />
+    <word id="26" glaux_id="102477209" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="27" glaux_id="102477210" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="38" />
+    <word id="28" glaux_id="102477211" form="πλεῖστοι" lemma="πολύς" postag="a-p---mns" relation="SBJ" head="46" />
+    <word id="29" glaux_id="102477212" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="38" />
+    <word id="30" glaux_id="102477213" form="ὡς" lemma="ὡς" postag="r--------" relation="AuxP" head="46" />
+    <word id="31" glaux_id="102477214" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="35" />
+    <word id="32" glaux_id="102477215" form="ἐγγυτάτω" lemma="ἐγγυτάτω" postag="r--------" relation="AuxP" head="35" />
+    <word id="33" glaux_id="102477216" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="34" />
+    <word id="34" glaux_id="102477217" form="ἀγορᾶς" lemma="ἀγορά" postag="n-s---fg-" relation="ADV" head="32" />
+    <word id="35" glaux_id="102477218" form="κατεσκευασμένους" lemma="κατασκευάζω" postag="v-prpmma-" relation="OBJ" head="30" />
+    <word id="36" glaux_id="102477219" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="37" glaux_id="102477220" form="ἐλάχιστοι" lemma="ἐλαχύς" postag="a-p---mns" relation="SBJ" head="45" />
+    <word id="38" glaux_id="102477221" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="39" glaux_id="102477222" form="ὡς" lemma="ὡς" postag="r--------" relation="AuxP" head="45" />
+    <word id="40" glaux_id="102477223" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="42" />
+    <word id="41" glaux_id="102477224" form="πλεῖστον" lemma="πολύς" postag="a-s---nas" relation="ADV" head="42" />
+    <word id="42" glaux_id="102477225" form="ἀπέχοντας" lemma="ἀπέχω" postag="v-pppama-" relation="OBJ" head="39" />
+    <word id="43" glaux_id="102477226" form="αὐτῆς" lemma="αὐτός" postag="p-s---fg-" relation="OBJ" head="42" />
+    <word id="44" glaux_id="102477227" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="45" glaux_id="1000017733" form="E" lemma="E" postag="z--------" relation="PRED_CO" head="38" artificial="elliptic" />
+    <word id="46" glaux_id="1000017732" form="E" lemma="E" postag="z--------" relation="PRED_CO" head="38" artificial="elliptic" />
+  </sentence>
+  <sentence id="149918" document_id="347">
+    <word id="1" glaux_id="102477228" form="ὥστ’" lemma="ὥστε" postag="c--------" relation="AuxC" head="22" />
+    <word id="2" glaux_id="102477229" form="εἴ" lemma="εἰ" postag="c--------" relation="AuxC" head="22" />
+    <word id="3" glaux_id="102477230" form="τις" lemma="τις" postag="p-s---cn-" relation="SBJ" head="6" />
+    <word id="4" glaux_id="102477231" form="ὑμῶν" lemma="σύ" postag="p2p---cg-" relation="ATR" head="3" />
+    <word id="5" glaux_id="102477232" form="πονηρίαν" lemma="πονηρία" postag="n-s---fa-" relation="OBJ" head="6" />
+    <word id="6" glaux_id="102477233" form="καταγνώσεται" lemma="καταγιγνώσκω" postag="v3sfim---" relation="ADV" head="2" />
+    <word id="7" glaux_id="102477234" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="10" />
+    <word id="8" glaux_id="102477235" form="ὡς" lemma="ὡς" postag="r--------" relation="AuxP" head="10" />
+    <word id="9" glaux_id="102477236" form="ἐμὲ" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="8" />
+    <word id="10" glaux_id="102477237" form="εἰσιόντων" lemma="εἰσέρχομαι" postag="v-pppamg-" relation="OBJ" head="6" />
+    <word id="11" glaux_id="102477238" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="12" glaux_id="102477239" form="δῆλον" lemma="δῆλος" postag="a-s---nn-" relation="PNOM" head="22" />
+    <word id="13" glaux_id="102477240" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="22" />
+    <word id="14" glaux_id="102477241" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="19" />
+    <word id="15" glaux_id="102477242" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="19" />
+    <word id="16" glaux_id="102477243" form="παρὰ" lemma="παρά" postag="r--------" relation="AuxP" head="19" />
+    <word id="17" glaux_id="102477244" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="18" />
+    <word id="18" glaux_id="102477245" form="ἄλλοις" lemma="ἄλλος" postag="p-p---md-" relation="ADV" head="16" />
+    <word id="19" glaux_id="102477246" form="διατριβόντων" lemma="διατρίβω" postag="v-pppamg-" relation="OBJ" head="21" />
+    <word id="20" glaux_id="102477247" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="21" glaux_id="1000017735" form="E" lemma="E" postag="z--------" relation="SBJ" head="13" artificial="elliptic" />
+    <word id="22" glaux_id="1000017734" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149919" document_id="347">
+    <word id="1" glaux_id="102477248" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="10" />
+    <word id="2" glaux_id="102477249" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="10" />
+    <word id="3" glaux_id="102477250" form="κα-" lemma="καί" postag="d--------" relation="AuxZ" head="4" />
+    <word id="4" glaux_id="102477251" form="κἀκείνων" lemma="ἐκεῖνος" postag="p-p---mg-" relation="OBJ" head="9" />
+    <word id="5" glaux_id="102477252" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="6" glaux_id="102477253" form="ἁπάντων" lemma="ἅπας" postag="a-p---mg-" relation="ATR" head="7" />
+    <word id="7" glaux_id="102477254" form="Ἀθηναίων" lemma="Ἀθηναῖος" postag="a-p---mg-" relation="OBJ" head="10" />
+    <word id="8" glaux_id="102477255" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="9" glaux_id="1000017736" form="E" lemma="E" postag="z--------" relation="ADV" head="1" artificial="elliptic" />
+    <word id="10" glaux_id="1000017737" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149920" document_id="347">
+    <word id="1" glaux_id="102477256" form="ἅπαντες" lemma="ἅπας" postag="a-p---mn-" relation="ADV" head="3" />
+    <word id="2" glaux_id="102477257" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="3" />
+    <word id="3" glaux_id="102477258" form="εἴθισθε" lemma="ἐθίζω" postag="v2prim---" relation="PRED" head="0" />
+    <word id="4" glaux_id="102477259" form="προσφοιτᾶν" lemma="προσφοιτάω" postag="v--pna---" relation="OBJ_CO" head="5" />
+    <word id="5" glaux_id="102477260" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="3" />
+    <word id="6" glaux_id="102477261" form="διατρίβειν" lemma="διατρίβω" postag="v--pna---" relation="OBJ_CO" head="5" />
+    <word id="7" glaux_id="102477262" form="ἁμοῦ" lemma="ἁμοῦ" postag="d--------" relation="ADV" head="5" />
+    <word id="8" glaux_id="102477263" form="γέ" lemma="γε" postag="d--------" relation="AuxZ" head="7" />
+    <word id="9" glaux_id="102477264" form="που" lemma="που" postag="d--------" relation="AuxZ" head="7" />
+    <word id="10" glaux_id="102477265" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149921" document_id="347">
+    <word id="1" glaux_id="102477266" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="AuxY" head="4" />
+    <word id="2" glaux_id="102477267" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="4" />
+    <word id="3" glaux_id="102477268" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="4" />
+    <word id="4" glaux_id="102477269" form="οἶδ’" lemma="οἶδα" postag="v1sria---" relation="PRED" head="0" />
+    <word id="5" glaux_id="102477270" form="ὅ" lemma="ὅς" postag="p-s---na-" relation="ADV" head="7" />
+    <word id="6" glaux_id="102477271" form="τι" lemma="τις" postag="p-s---na-" relation="ATR" head="5" />
+    <word id="7" glaux_id="102477272" form="δεῖ" lemma="δέω" postag="v3spia---" relation="OBJ" head="4" />
+    <word id="8" glaux_id="102477273" form="λίαν" lemma="λίαν" postag="d--------" relation="ADV" head="10" />
+    <word id="9" glaux_id="102477274" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="SBJ" head="18" />
+    <word id="10" glaux_id="102477275" form="ἀκριβῶς" lemma="ἀκριβής" postag="d--------" relation="ADV" head="11" />
+    <word id="11" glaux_id="102477276" form="ἀπολογούμενον" lemma="ἀπολογέομαι" postag="v-sppmma-" relation="ADV" head="18" />
+    <word id="12" glaux_id="102477277" form="πρὸς" lemma="πρός" postag="r--------" relation="AuxP" head="11" />
+    <word id="13" glaux_id="102477278" form="ἓν" lemma="εἷς" postag="m-s---na-" relation="OBJ" head="12" />
+    <word id="14" glaux_id="102477279" form="ἕκαστον" lemma="ἕκαστος" postag="a-s---na-" relation="ATR" head="13" />
+    <word id="15" glaux_id="102477280" form="ὑμῖν" lemma="σύ" postag="p2p---cd-" relation="OBJ" head="18" />
+    <word id="16" glaux_id="102477281" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102477282" form="εἰρημένων" lemma="λέγω" postag="v-prpmng-" relation="ATR" head="13" />
+    <word id="18" glaux_id="102477283" form="ἐνοχλεῖν" lemma="ἐνοχλέω" postag="v--pna---" relation="SBJ" head="7" />
+    <word id="19" glaux_id="102477284" form="πλείω" lemma="πολύς" postag="a-s---mac" relation="ATR" head="20" />
+    <word id="20" glaux_id="102477285" form="χρόνον" lemma="χρόνος" postag="n-s---ma-" relation="ADV" head="18" />
+    <word id="21" glaux_id="102477286" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149922" document_id="347">
+    <word id="1" glaux_id="102477287" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="9" />
+    <word id="2" glaux_id="102477288" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="9" />
+    <word id="3" glaux_id="102477289" form="ὑπὲρ" lemma="ὑπέρ" postag="r--------" relation="AuxP" head="6" />
+    <word id="4" glaux_id="102477290" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102477291" form="μεγίστων" lemma="μέγας" postag="a-p---ngs" relation="OBJ" head="3" />
+    <word id="6" glaux_id="102477292" form="εἴρηκα" lemma="λέγω" postag="v1sria---" relation="ADV" head="1" />
+    <word id="7" glaux_id="102477293" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102477294" form="τί" lemma="τίς" postag="p-s---na-" relation="ADV" head="9" />
+    <word id="9" glaux_id="102477295" form="δεῖ" lemma="δέω" postag="v3spia---" relation="PRED" head="0" />
+    <word id="10" glaux_id="102477296" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="15" />
+    <word id="11" glaux_id="102477297" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102477298" form="φαύλων" lemma="φαῦλος" postag="a-p---ng-" relation="ADV" head="10" />
+    <word id="13" glaux_id="102477299" form="ὁμοίως" lemma="ὅμοιος" postag="d--------" relation="ADV" head="15" />
+    <word id="14" glaux_id="102477300" form="τούτῳ" lemma="οὗτος" postag="p-s---md-" relation="ADV" head="13" />
+    <word id="15" glaux_id="102477301" form="σπουδάζειν" lemma="σπουδάζω" postag="v--pna---" relation="SBJ" head="9" />
+    <word id="16" glaux_id="102477302" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149923" document_id="347">
+    <word id="1" glaux_id="102477303" form="ἐγὼ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="8" />
+    <word id="2" glaux_id="102477304" form="δ’" lemma="δέ" postag="b--------" relation="AuxY" head="8" />
+    <word id="3" glaux_id="102477305" form="ὑμῶν" lemma="σύ" postag="p2p---cg-" relation="OBJ" head="8" />
+    <word id="4" glaux_id="102477306" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="5" glaux_id="102477307" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="6" />
+    <word id="6" glaux_id="102477308" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="8" />
+    <word id="7" glaux_id="102477309" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102477310" form="δέομαι" lemma="δέω" postag="v1spim---" relation="PRED" head="0" />
+    <word id="9" glaux_id="102477311" form="πάντων" lemma="πᾶς" postag="a-p---mg-" relation="ATR" head="3" />
+    <word id="10" glaux_id="102477312" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="11" />
+    <word id="11" glaux_id="102477313" form="αὐτὴν" lemma="αὐτός" postag="p-s---fa-" relation="ATR" head="15" />
+    <word id="12" glaux_id="102477314" form="ἔχειν" lemma="ἔχω" postag="v--pna---" relation="OBJ" head="8" />
+    <word id="13" glaux_id="102477315" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="12" />
+    <word id="14" glaux_id="102477316" form="ἐμοῦ" lemma="ἐγώ" postag="p1s---cg-" relation="ADV" head="13" />
+    <word id="15" glaux_id="102477317" form="διάνοιαν" lemma="διάνοια" postag="n-s---fa-" relation="OBJ" head="12" />
+    <word id="16" glaux_id="102477318" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="17" glaux_id="102477319" form="ἥνπερ" lemma="ὅς" postag="p-s---fa-" relation="OBJ" head="21" />
+    <word id="18" glaux_id="102477320" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="19" />
+    <word id="19" glaux_id="102477321" form="πρότερον" lemma="πρότερος" postag="d-------c" relation="ADV" head="21" />
+    <word id="20" glaux_id="102477322" form="." lemma="." postag="u--------" relation="AuxK" head="8" />
+    <word id="21" glaux_id="1000017738" form="E" lemma="E" postag="z--------" relation="ATR" head="15" artificial="elliptic" />
+  </sentence>
+  <sentence id="149924" document_id="347">
+    <word id="1" glaux_id="102477323" form="μη" lemma="μή" postag="d--------" relation="AuxZ" head="17" />
+    <word id="2" glaux_id="102477324" form="-δ’" lemma="δέ" postag="b--------" relation="MWE" head="1" />
+    <word id="3" glaux_id="102477325" form="οὗ" lemma="ὅς" postag="p-s---ng-" relation="OBJ" head="5" />
+    <word id="4" glaux_id="102477326" form="μόνου" lemma="μόνος" postag="a-s---ng-" relation="APOS" head="3" />
+    <word id="5" glaux_id="102477327" form="μεταλαβεῖν" lemma="μεταλαμβάνω" postag="v--ana---" relation="ADV" head="6" />
+    <word id="6" glaux_id="102477328" form="ἔδωκεν" lemma="δίδωμι" postag="v3saia---" relation="ATR" head="14" />
+    <word id="7" glaux_id="102477329" form="ἡ" lemma="ὁ" postag="l-s---fn-" relation="ATR" head="20" />
+    <word id="8" glaux_id="102477330" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="6" />
+    <word id="9" glaux_id="102477331" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="4" />
+    <word id="10" glaux_id="102477332" form="ἐν" lemma="ἐν" postag="r--------" relation="AuxP" head="9" />
+    <word id="11" glaux_id="102477333" form="τῇ" lemma="ὁ" postag="l-s---fd-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102477334" form="πατρίδι" lemma="πατρίς" postag="n-s---fd-" relation="ATR" head="10" />
+    <word id="13" glaux_id="102477335" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="14" glaux_id="102477336" form="τούτου" lemma="οὗτος" postag="p-s---ng-" relation="OBJ" head="17" />
+    <word id="15" glaux_id="102477337" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="17" />
+    <word id="16" glaux_id="102477338" form="τουτονὶ" lemma="οὗτος" postag="p-s---ma-" relation="ADV" head="15" />
+    <word id="17" glaux_id="102477339" form="ἀποστερήσητέ" lemma="ἀποστερέω" postag="v2pasa---" relation="PRED" head="0" />
+    <word id="18" glaux_id="102477340" form="με" lemma="ἐγώ" postag="p1s---ca-" relation="OBJ" head="17" />
+    <word id="19" glaux_id="102477341" form="·" lemma="·" postag="u--------" relation="AuxK" head="0" />
+    <word id="20" glaux_id="1000017739" form="E" lemma="E" postag="z--------" relation="SBJ" head="6" artificial="elliptic" />
+  </sentence>
+  <sentence id="149925" document_id="347">
+    <word id="1" glaux_id="102477342" form="μη" lemma="μή" postag="d--------" relation="AuxZ" head="14" />
+    <word id="2" glaux_id="102477343" form="-δ’" lemma="δέ" postag="b--------" relation="MWE" head="1" />
+    <word id="3" glaux_id="102477344" form="ἃ" lemma="ὅς" postag="p-p---na-" relation="OBJ" head="7" />
+    <word id="4" glaux_id="102477345" form="πάλαι" lemma="πάλαι" postag="d--------" relation="ADV" head="7" />
+    <word id="5" glaux_id="102477346" form="κοινῇ" lemma="κοινῇ" postag="d--------" relation="ADV" head="7" />
+    <word id="6" glaux_id="102477347" form="πάντες" lemma="πᾶς" postag="a-p---mn-" relation="SBJ" head="7" />
+    <word id="7" glaux_id="102477348" form="ἔδοτέ" lemma="δίδωμι" postag="v2paia---" relation="OBJ" head="17" />
+    <word id="8" glaux_id="102477349" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="7" />
+    <word id="9" glaux_id="102477350" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102477351" form="νῦν" lemma="νῦν" postag="d--------" relation="ADV" head="14" />
+    <word id="11" glaux_id="102477352" form="οὗτος" lemma="οὗτος" postag="p-s---mn-" relation="SBJ" head="14" />
+    <word id="12" glaux_id="102477353" form="εἷς" lemma="εἷς" postag="m-s---mn-" relation="PNOM" head="13" />
+    <word id="13" glaux_id="102477354" form="ὢν" lemma="εἰμί" postag="v-sppamn-" relation="ADV" head="14" />
+    <word id="14" glaux_id="102477355" form="πείσῃ" lemma="πείθω" postag="v3sasa---" relation="PRED" head="0" />
+    <word id="15" glaux_id="102477356" form="πάλιν" lemma="πάλιν" postag="d--------" relation="ADV" head="17" />
+    <word id="16" glaux_id="102477357" form="ὑμᾶς" lemma="σύ" postag="p2p---ca-" relation="SBJ" head="17" />
+    <word id="17" glaux_id="102477358" form="ἀφελέσθαι" lemma="ἀφαιρέω" postag="v--anm---" relation="OBJ" head="14" />
+    <word id="18" glaux_id="102477359" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149926" document_id="347">
+    <word id="1" glaux_id="102477360" form="ἐπειδὴ" lemma="ἐπειδή" postag="c--------" relation="AuxC" head="18" />
+    <word id="2" glaux_id="102477361" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="18" />
+    <word id="3" glaux_id="102477362" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="4" glaux_id="102477363" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="5" />
+    <word id="5" glaux_id="102477364" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="18" />
+    <word id="6" glaux_id="102477365" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102477366" form="τῶν" lemma="ὁ" postag="l-p---fg-" relation="ATR" head="9" />
+    <word id="8" glaux_id="102477367" form="μεγίστων" lemma="μέγας" postag="a-p---fgs" relation="ATR" head="9" />
+    <word id="9" glaux_id="102477368" form="ἀρχῶν" lemma="ἀρχή" postag="n-p---fg-" relation="OBJ" head="12" />
+    <word id="10" glaux_id="102477369" form="ὁ" lemma="ὁ" postag="l-s---mn-" relation="ATR" head="11" />
+    <word id="11" glaux_id="102477370" form="δαίμων" lemma="δαίμων" postag="n-s---mn-" relation="SBJ" head="12" />
+    <word id="12" glaux_id="102477371" form="ἀπεστέρησεν" lemma="ἀποστερέω" postag="v3saia---" relation="ADV" head="1" />
+    <word id="13" glaux_id="102477372" form="ἡμᾶς" lemma="ἐγώ" postag="p1p---ca-" relation="OBJ" head="12" />
+    <word id="14" glaux_id="102477373" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="15" glaux_id="102477374" form="ἡ" lemma="ὁ" postag="l-s---fn-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102477375" form="πόλις" lemma="πόλις" postag="n-s---fn-" relation="SBJ" head="18" />
+    <word id="17" glaux_id="102477376" form="ἡμῖν" lemma="ἐγώ" postag="p1p---cd-" relation="ADV" head="18" />
+    <word id="18" glaux_id="102477377" form="ἐψηφίσατο" lemma="ψηφίζω" postag="v3saim---" relation="PRED" head="0" />
+    <word id="19" glaux_id="102477378" form="τοῦτο" lemma="οὗτος" postag="p-s---na-" relation="ATR" head="21" />
+    <word id="20" glaux_id="102477379" form="τὸ" lemma="ὁ" postag="l-s---na-" relation="ATR" head="21" />
+    <word id="21" glaux_id="102477380" form="ἀργύριον" lemma="ἀργύριον" postag="n-s---na-" relation="OBJ" head="18" />
+    <word id="22" glaux_id="102477381" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="23" glaux_id="102477382" form="ἡγουμένη" lemma="ἡγέομαι" postag="v-sppmfn-" relation="ADV" head="18" />
+    <word id="24" glaux_id="102477383" form="κοινὰς" lemma="κοινός" postag="a-p---fa-" relation="PNOM" head="25" />
+    <word id="25" glaux_id="102477384" form="εἶναι" lemma="εἰμί" postag="v--pna---" relation="OBJ" head="23" />
+    <word id="26" glaux_id="102477385" form="τὰς" lemma="ὁ" postag="l-p---fa-" relation="ATR" head="27" />
+    <word id="27" glaux_id="102477386" form="τύχας" lemma="τύχη" postag="n-p---fa-" relation="SBJ" head="25" />
+    <word id="28" glaux_id="102477387" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="29" />
+    <word id="29" glaux_id="102477388" form="ἅπασι" lemma="ἅπας" postag="a-p---md-" relation="ADV" head="24" />
+    <word id="30" glaux_id="102477389" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="33" />
+    <word id="31" glaux_id="102477390" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="32" />
+    <word id="32" glaux_id="102477391" form="κακῶν" lemma="κακός" postag="a-p---ng-" relation="ATR_CO" head="33" />
+    <word id="33" glaux_id="102477392" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="27" />
+    <word id="34" glaux_id="102477393" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="35" />
+    <word id="35" glaux_id="102477394" form="ἀγαθῶν" lemma="ἀγαθός" postag="a-p---ng-" relation="ATR_CO" head="33" />
+    <word id="36" glaux_id="102477395" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149927" document_id="347">
+    <word id="1" glaux_id="102477396" form="πῶς" lemma="πῶς" postag="d--------" relation="ADV" head="6" />
+    <word id="2" glaux_id="102477397" form="οὖν" lemma="οὖν" postag="g--------" relation="AuxY" head="6" />
+    <word id="3" glaux_id="102477398" form="οὐκ" lemma="οὐ" postag="d--------" relation="AuxZ" head="6" />
+    <word id="4" glaux_id="102477399" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="6" />
+    <word id="5" glaux_id="102477400" form="δειλαιότατος" lemma="δείλαιος" postag="a-s---mns" relation="PNOM" head="6" />
+    <word id="6" glaux_id="102477401" form="εἴην" lemma="εἰμί" postag="v1spoa---" relation="PRED" head="0" />
+    <word id="7" glaux_id="102477402" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102477403" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="6" />
+    <word id="9" glaux_id="102477404" form="τῶν" lemma="ὁ" postag="l-p---ng-" relation="ATR" head="12" />
+    <word id="10" glaux_id="102477405" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="21" />
+    <word id="11" glaux_id="102477406" form="καλλίστων" lemma="καλός" postag="a-p---ngs" relation="OBJ_CO" head="12" />
+    <word id="12" glaux_id="102477407" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="17" />
+    <word id="13" glaux_id="102477408" form="μεγίστων" lemma="μέγας" postag="a-p---ngs" relation="OBJ_CO" head="12" />
+    <word id="14" glaux_id="102477409" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="18" />
+    <word id="15" glaux_id="102477410" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="16" />
+    <word id="16" glaux_id="102477411" form="συμφορὰν" lemma="συμφορά" postag="n-s---fa-" relation="ADV" head="14" />
+    <word id="17" glaux_id="102477412" form="ἀπεστερημένος" lemma="ἀποστερέω" postag="v-srpmmn-" relation="PNOM" head="18" />
+    <word id="18" glaux_id="102477413" form="εἴην" lemma="εἰμί" postag="v1spoa---" relation="ADV_CO" head="21" />
+    <word id="19" glaux_id="102477414" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="20" glaux_id="102477415" form="ἃ" lemma="ὅς" postag="p-p---na-" relation="OBJ" head="24" />
+    <word id="21" glaux_id="102477416" form="δ’" lemma="δέ" postag="b--------" relation="COORD" head="8" />
+    <word id="22" glaux_id="102477417" form="ἡ" lemma="ὁ" postag="l-s---fn-" relation="ATR" head="23" />
+    <word id="23" glaux_id="102477418" form="πόλις" lemma="πόλις" postag="n-s---fn-" relation="SBJ" head="24" />
+    <word id="24" glaux_id="102477419" form="ἔδωκε" lemma="δίδωμι" postag="v3saia---" relation="OBJ" head="33" />
+    <word id="25" glaux_id="102477420" form="προνοηθεῖσα" lemma="προνοέω" postag="v-sappfn-" relation="ADV" head="24" />
+    <word id="26" glaux_id="102477421" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="28" />
+    <word id="27" glaux_id="102477422" form="οὕτως" lemma="οὕτως" postag="d--------" relation="ADV" head="28" />
+    <word id="28" glaux_id="102477423" form="διακειμένων" lemma="διάκειμαι" postag="v-prpmmg-" relation="OBJ" head="25" />
+    <word id="29" glaux_id="102477424" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="30" glaux_id="102477425" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="33" />
+    <word id="31" glaux_id="102477426" form="τὸν" lemma="ὁ" postag="l-s---ma-" relation="ATR" head="32" />
+    <word id="32" glaux_id="102477427" form="κατήγορον" lemma="κατήγορος" postag="a-s---ma-" relation="ADV" head="30" />
+    <word id="33" glaux_id="102477428" form="ἀφαιρεθείην" lemma="ἀφαιρέω" postag="v1saop---" relation="ADV_CO" head="21" />
+    <word id="34" glaux_id="102477429" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149928" document_id="347">
+    <word id="1" glaux_id="102477430" form="μηδαμῶς" lemma="μηδαμῶς" postag="d--------" relation="ADV" head="7" />
+    <word id="2" glaux_id="102477431" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="3" glaux_id="102477432" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="4" />
+    <word id="4" glaux_id="102477433" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="7" />
+    <word id="5" glaux_id="102477434" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="6" glaux_id="102477435" form="ταύτῃ" lemma="ταύτῃ" postag="d--------" relation="ADV" head="7" />
+    <word id="7" glaux_id="102477436" form="θῆσθε" lemma="τίθημι" postag="v2pasm---" relation="PRED" head="0" />
+    <word id="8" glaux_id="102477437" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="9" />
+    <word id="9" glaux_id="102477438" form="ψῆφον" lemma="ψῆφος" postag="n-s---fa-" relation="OBJ" head="7" />
+    <word id="10" glaux_id="102477439" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149929" document_id="347">
+    <word id="1" glaux_id="102477440" form="διὰ" lemma="διά" postag="r--------" relation="AuxP" head="6" />
+    <word id="2" glaux_id="102477441" form="τί" lemma="τίς" postag="p-s---na-" relation="ADV" head="1" />
+    <word id="3" glaux_id="102477442" form="γὰρ" lemma="γάρ" postag="g--------" relation="AuxY" head="6" />
+    <word id="4" glaux_id="102477443" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="6" />
+    <word id="5" glaux_id="102477444" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="6" />
+    <word id="6" glaux_id="102477445" form="τύχοιμι" lemma="τυγχάνω" postag="v1saoa---" relation="PRED" head="0" />
+    <word id="7" glaux_id="102477446" form="τοιούτων" lemma="τοιοῦτος" postag="p-p---mg-" relation="ATR" head="8" />
+    <word id="8" glaux_id="102477447" form="ὑμῶν" lemma="σύ" postag="p2p---cg-" relation="OBJ" head="6" />
+    <word id="9" glaux_id="102477448" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149930" document_id="347">
+    <word id="1" glaux_id="102477449" form="πότερον" lemma="πότερος" postag="d--------" relation="ADV" head="14" />
+    <word id="2" glaux_id="102477450" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="14" />
+    <word id="3" glaux_id="102477451" form="δι’" lemma="διά" postag="r--------" relation="AuxP" head="10" />
+    <word id="4" glaux_id="102477452" form="ἐμέ" lemma="ἐγώ" postag="p1s---ca-" relation="ADV" head="3" />
+    <word id="5" glaux_id="102477453" form="τις" lemma="τις" postag="p-s---cn-" relation="SBJ" head="10" />
+    <word id="6" glaux_id="102477454" form="εἰς" lemma="εἰς" postag="r--------" relation="AuxP" head="9" />
+    <word id="7" glaux_id="102477455" form="ἀγῶνα" lemma="ἀγών" postag="n-s---ma-" relation="OBJ" head="6" />
+    <word id="8" glaux_id="102477456" form="πώποτε" lemma="πώποτε" postag="d--------" relation="ADV" head="10" />
+    <word id="9" glaux_id="102477457" form="καταστὰς" lemma="καθίστημι" postag="v-sapamn-" relation="ADV" head="10" />
+    <word id="10" glaux_id="102477458" form="ἀπώλεσε" lemma="ἀπόλλυμι" postag="v3saia---" relation="ADV" head="2" />
+    <word id="11" glaux_id="102477459" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="12" />
+    <word id="12" glaux_id="102477460" form="οὐσίαν" lemma="οὐσία" postag="n-s---fa-" relation="OBJ" head="10" />
+    <word id="13" glaux_id="102477461" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="14" glaux_id="1000017740" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149931" document_id="347">
+    <word id="1" glaux_id="102477462" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="AuxY" head="6" />
+    <word id="2" glaux_id="102477463" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="5" />
+    <word id="3" glaux_id="102477464" form="-δ’" lemma="δέ" postag="b--------" relation="MWE" head="2" />
+    <word id="4" glaux_id="102477465" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="6" />
+    <word id="5" glaux_id="102477466" form="εἷς" lemma="εἷς" postag="m-s---mn-" relation="SBJ" head="6" />
+    <word id="6" glaux_id="102477467" form="ἀποδείξειεν" lemma="ἀποδείκνυμι" postag="v3saoa---" relation="PRED" head="0" />
+    <word id="7" glaux_id="102477468" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149932" document_id="347">
+    <word id="1" glaux_id="102477469" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="AuxY" head="10" />
+    <word id="2" glaux_id="102477470" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="10" />
+    <word id="3" glaux_id="102477471" form="πολυπράγμων" lemma="πολυπράγμων" postag="a-s---mn-" relation="PNOM_CO" head="7" />
+    <word id="4" glaux_id="102477472" form="εἰμὶ" lemma="εἰμί" postag="v1spia---" relation="ADV" head="2" />
+    <word id="5" glaux_id="102477473" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="7" />
+    <word id="6" glaux_id="102477474" form="θρασὺς" lemma="θρασύς" postag="a-s---mn-" relation="PNOM_CO" head="7" />
+    <word id="7" glaux_id="102477475" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="4" />
+    <word id="8" glaux_id="102477476" form="φιλαπεχθήμων" lemma="φιλαπεχθήμων" postag="a-s---mn-" relation="PNOM_CO" head="7" />
+    <word id="9" glaux_id="102477477" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="10" glaux_id="1000017741" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149933" document_id="347">
+    <word id="1" glaux_id="102477478" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="AuxY" head="10" />
+    <word id="2" glaux_id="102477479" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="10" />
+    <word id="3" glaux_id="102477480" form="τοιαύταις" lemma="τοιοῦτος" postag="p-p---fd-" relation="ATR" head="4" />
+    <word id="4" glaux_id="102477481" form="ἀφορμαῖς" lemma="ἀφορμή" postag="n-p---fd-" relation="OBJ" head="11" />
+    <word id="5" glaux_id="102477482" form="τοῦ" lemma="ὁ" postag="l-s---mg-" relation="ATR" head="6" />
+    <word id="6" glaux_id="102477483" form="βίου" lemma="βίος" postag="n-s---mg-" relation="ATR" head="4" />
+    <word id="7" glaux_id="102477484" form="πρὸς" lemma="πρός" postag="r--------" relation="AuxP" head="11" />
+    <word id="8" glaux_id="102477485" form="τὰ" lemma="ὁ" postag="l-p---na-" relation="ATR" head="9" />
+    <word id="9" glaux_id="102477486" form="τοιαῦτα" lemma="τοιοῦτος" postag="p-p---na-" relation="OBJ" head="7" />
+    <word id="10" glaux_id="102477487" form="τυγχάνω" lemma="τυγχάνω" postag="v1spia---" relation="PRED" head="0" />
+    <word id="11" glaux_id="102477488" form="χρώμενος" lemma="χράω" postag="v-sppmmn-" relation="PNOM" head="10" />
+    <word id="12" glaux_id="102477489" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149934" document_id="347">
+    <word id="1" glaux_id="102477490" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="AuxY" head="9" />
+    <word id="2" glaux_id="102477491" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="9" />
+    <word id="3" glaux_id="102477492" form="λίαν" lemma="λίαν" postag="d--------" relation="ADV" head="5" />
+    <word id="4" glaux_id="102477493" form="ὑβριστὴς" lemma="ὑβριστής" postag="n-s---mn-" relation="PNOM_CO" head="5" />
+    <word id="5" glaux_id="102477494" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="8" />
+    <word id="6" glaux_id="102477495" form="βίαιος" lemma="βίαιος" postag="a-s---mn-" relation="PNOM_CO" head="5" />
+    <word id="7" glaux_id="102477496" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="8" glaux_id="1000017743" form="E" lemma="E" postag="z--------" relation="ADV" head="2" artificial="elliptic" />
+    <word id="9" glaux_id="1000017742" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149935" document_id="347">
+    <word id="1" glaux_id="102477497" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="AuxY" head="6" />
+    <word id="2" glaux_id="102477498" form="οὐ" lemma="οὐ" postag="d--------" relation="AuxZ" head="6" />
+    <word id="3" glaux_id="102477499" form="-δ’" lemma="δέ" postag="b--------" relation="MWE" head="2" />
+    <word id="4" glaux_id="102477500" form="ἂν" lemma="ἄν" postag="g--------" relation="AuxY" head="6" />
+    <word id="5" glaux_id="102477501" form="αὐτὸς" lemma="αὐτός" postag="p-s---mn-" relation="ADV" head="6" />
+    <word id="6" glaux_id="102477502" form="φήσειεν" lemma="φημί" postag="v3saoa---" relation="PRED" head="0" />
+    <word id="7" glaux_id="102477503" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="8" glaux_id="102477504" form="εἰ" lemma="εἰ" postag="c--------" relation="AuxC" head="6" />
+    <word id="9" glaux_id="102477505" form="μὴ" lemma="μή" postag="d--------" relation="AuxZ" head="10" />
+    <word id="10" glaux_id="102477506" form="βούλοιτο" lemma="βούλομαι" postag="v3spom---" relation="ADV" head="8" />
+    <word id="11" glaux_id="102477507" form="καὶ" lemma="καί" postag="d--------" relation="AuxZ" head="12" />
+    <word id="12" glaux_id="102477508" form="τοῦτο" lemma="οὗτος" postag="p-s---na-" relation="OBJ" head="13" />
+    <word id="13" glaux_id="102477509" form="ψεύδεσθαι" lemma="ψεύδω" postag="v--pnm---" relation="OBJ" head="10" />
+    <word id="14" glaux_id="102477510" form="τοῖς" lemma="ὁ" postag="l-p---nd-" relation="ATR" head="15" />
+    <word id="15" glaux_id="102477511" form="ἄλλοις" lemma="ἄλλος" postag="p-p---nd-" relation="OBJ" head="16" />
+    <word id="16" glaux_id="102477512" form="ὁμοίως" lemma="ὅμοιος" postag="d--------" relation="ADV" head="13" />
+    <word id="17" glaux_id="102477513" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149936" document_id="347">
+    <word id="1" glaux_id="102477514" form="ἀλλ’" lemma="ἀλλά" postag="b--------" relation="AuxY" head="15" />
+    <word id="2" glaux_id="102477515" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="15" />
+    <word id="3" glaux_id="102477516" form="ἐπὶ" lemma="ἐπί" postag="r--------" relation="AuxP" head="8" />
+    <word id="4" glaux_id="102477517" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102477518" form="τριάκοντα" lemma="τριάκοντα" postag="m--------" relation="ATR" head="3" />
+    <word id="6" glaux_id="102477519" form="γενόμενος" lemma="γίγνομαι" postag="v-sapmmn-" relation="ADV" head="10" />
+    <word id="7" glaux_id="102477520" form="ἐν" lemma="ἐν" postag="r--------" relation="AuxP" head="6" />
+    <word id="8" glaux_id="102477521" form="δυνάμει" lemma="δύναμις" postag="n-s---fd-" relation="PNOM" head="7" />
+    <word id="9" glaux_id="102477522" form="κακῶς" lemma="κακός" postag="d--------" relation="ADV" head="10" />
+    <word id="10" glaux_id="102477523" form="ἐποίησα" lemma="ποιέω" postag="v1saia---" relation="ADV" head="2" />
+    <word id="11" glaux_id="102477524" form="πολλοὺς" lemma="πολύς" postag="a-p---ma-" relation="OBJ" head="10" />
+    <word id="12" glaux_id="102477525" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="13" />
+    <word id="13" glaux_id="102477526" form="πολιτῶν" lemma="πολίτης" postag="n-p---mg-" relation="ATR" head="11" />
+    <word id="14" glaux_id="102477527" form=";" lemma=";" postag="u--------" relation="AuxK" head="0" />
+    <word id="15" glaux_id="1000017744" form="E" lemma="E" postag="z--------" relation="PRED" head="0" artificial="elliptic" />
+  </sentence>
+  <sentence id="149937" document_id="347">
+    <word id="1" glaux_id="102477528" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="AuxY" head="13" />
+    <word id="2" glaux_id="102477529" form="μετὰ" lemma="μετά" postag="r--------" relation="AuxP" head="6" />
+    <word id="3" glaux_id="102477530" form="τοῦ" lemma="ὁ" postag="l-s---ng-" relation="ATR" head="5" />
+    <word id="4" glaux_id="102477531" form="ὑμετέρου" lemma="ὑμέτερος" postag="a-s---ng-" relation="ATR" head="5" />
+    <word id="5" glaux_id="102477532" form="πλήθους" lemma="πλῆθος" postag="n-s---ng-" relation="ADV" head="2" />
+    <word id="6" glaux_id="102477533" form="ἔφυγον" lemma="φεύγω" postag="v3paia---" relation="PRED_CO" head="13" />
+    <word id="7" glaux_id="102477534" form="εἰς" lemma="εἰς" postag="r--------" relation="AuxP" head="6" />
+    <word id="8" glaux_id="102477535" form="Χαλκίδα" lemma="Χαλκίς" postag="n-s---fa-" relation="OBJ" head="7" />
+    <word id="9" glaux_id="102477536" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="8" />
+    <word id="10" glaux_id="102477537" form="ἐπ’" lemma="ἐπί" postag="r--------" relation="AuxP" head="8" />
+    <word id="11" glaux_id="102477538" form="Εὐρίπῳ" lemma="Εὔριπος" postag="n-s---md-" relation="ATR" head="10" />
+    <word id="12" glaux_id="102477539" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="13" glaux_id="102477540" form="καὶ" lemma="καί" postag="b--------" relation="COORD" head="0" />
+    <word id="14" glaux_id="102477541" form="ἐξόν" lemma="ἔξεστι" postag="v-sppana-" relation="ADV" head="23" />
+    <word id="15" glaux_id="102477542" form="μοι" lemma="ἐγώ" postag="p1s---cd-" relation="OBJ" head="14" />
+    <word id="16" glaux_id="102477543" form="μετ’" lemma="μετά" postag="r--------" relation="AuxP" head="19" />
+    <word id="17" glaux_id="102477544" form="ἐκείνων" lemma="ἐκεῖνος" postag="p-p---mg-" relation="ADV" head="16" />
+    <word id="18" glaux_id="102477545" form="ἀδεῶς" lemma="ἀδεής" postag="d--------" relation="ADV" head="19" />
+    <word id="19" glaux_id="102477546" form="πολιτεύεσθαι" lemma="πολιτεύω" postag="v--pnm---" relation="SBJ" head="14" />
+    <word id="20" glaux_id="102477547" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="21" glaux_id="102477548" form="μεθ’" lemma="μετά" postag="r--------" relation="AuxP" head="24" />
+    <word id="22" glaux_id="102477549" form="ὑμῶν" lemma="σύ" postag="p2p---cg-" relation="ADV" head="21" />
+    <word id="23" glaux_id="102477550" form="εἱλόμην" lemma="αἱρέω" postag="v1saim---" relation="PRED_CO" head="13" />
+    <word id="24" glaux_id="102477551" form="κινδυνεύειν" lemma="κινδυνεύω" postag="v--pna---" relation="OBJ" head="23" />
+    <word id="25" glaux_id="102477552" form="ἀπελθών" lemma="ἀπέρχομαι" postag="v-sapamn-" relation="ADV" head="23" />
+    <word id="26" glaux_id="102477553" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149938" document_id="347">
+    <word id="1" glaux_id="102477554" form="μὴ" lemma="μή" postag="d--------" relation="AuxZ" head="11" />
+    <word id="2" glaux_id="102477555" form="τοίνυν" lemma="τοίνυν" postag="g--------" relation="AuxY" head="11" />
+    <word id="3" glaux_id="102477556" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="4" glaux_id="102477557" form="ὦ" lemma="ὦ" postag="i--------" relation="AuxZ" head="5" />
+    <word id="5" glaux_id="102477558" form="βουλή" lemma="βουλή" postag="n-s---fv-" relation="ExD" head="16" />
+    <word id="6" glaux_id="102477559" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="7" glaux_id="102477560" form="μηδὲν" lemma="μηδείς" postag="p-s---na-" relation="OBJ" head="8" />
+    <word id="8" glaux_id="102477561" form="ἡμαρτηκὼς" lemma="ἁμαρτάνω" postag="v-srpamn-" relation="PNOM" head="11" />
+    <word id="9" glaux_id="102477562" form="ὁμοίων" lemma="ὅμοιος" postag="a-p---mg-" relation="ATR" head="10" />
+    <word id="10" glaux_id="102477563" form="ὑμῶν" lemma="σύ" postag="p2p---cg-" relation="OBJ" head="11" />
+    <word id="11" glaux_id="102477564" form="τύχοιμι" lemma="τυγχάνω" postag="v1saoa---" relation="PRED_CO" head="16" />
+    <word id="12" glaux_id="102477565" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="14" />
+    <word id="13" glaux_id="102477566" form="πολλὰ" lemma="πολύς" postag="a-p---na-" relation="OBJ" head="14" />
+    <word id="14" glaux_id="102477567" form="ἠδικηκόσιν" lemma="ἀδικέω" postag="v-prpamd-" relation="ADV" head="9" />
+    <word id="15" glaux_id="102477568" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="16" glaux_id="102477569" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="COORD" head="0" />
+    <word id="17" glaux_id="102477570" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="19" />
+    <word id="18" glaux_id="102477571" form="αὐτὴν" lemma="αὐτός" postag="p-s---fa-" relation="ATR" head="19" />
+    <word id="19" glaux_id="102477572" form="ψῆφον" lemma="ψῆφος" postag="n-s---fa-" relation="OBJ" head="20" />
+    <word id="20" glaux_id="102477573" form="θέσθε" lemma="τίθημι" postag="v2pamm---" relation="PRED_CO" head="16" />
+    <word id="21" glaux_id="102477574" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="20" />
+    <word id="22" glaux_id="102477575" form="ἐμοῦ" lemma="ἐγώ" postag="p1s---cg-" relation="ADV" head="21" />
+    <word id="23" glaux_id="102477576" form="ταῖς" lemma="ὁ" postag="l-p---fd-" relation="ATR" head="25" />
+    <word id="24" glaux_id="102477577" form="ἄλλαις" lemma="ἄλλος" postag="p-p---fd-" relation="ATR" head="25" />
+    <word id="25" glaux_id="102477578" form="βουλαῖς" lemma="βουλή" postag="n-p---fd-" relation="ADV" head="18" />
+    <word id="26" glaux_id="102477579" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="27" glaux_id="102477580" form="ἀναμνησθέντες" lemma="ἀναμιμνῄσκω" postag="v-pappmn-" relation="ADV" head="20" />
+    <word id="28" glaux_id="102477581" form="ὅτι" lemma="ὅτι" postag="c--------" relation="AuxC" head="27" />
+    <word id="29" glaux_id="102477582" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="35" />
+    <word id="30" glaux_id="102477583" form="-τε" lemma="τε" postag="b--------" relation="AuxY" head="35" />
+    <word id="31" glaux_id="102477584" form="χρήματα" lemma="χρῆμα" postag="n-p---na-" relation="OBJ" head="32" />
+    <word id="32" glaux_id="102477585" form="διαχειρίσας" lemma="διαχειρίζω" postag="v-sapamn-" relation="ADV" head="35" />
+    <word id="33" glaux_id="102477586" form="τῆς" lemma="ὁ" postag="l-s---fg-" relation="ATR" head="34" />
+    <word id="34" glaux_id="102477587" form="πόλεως" lemma="πόλις" postag="n-s---fg-" relation="ATR" head="31" />
+    <word id="35" glaux_id="102477588" form="δίδωμι" lemma="δίδωμι" postag="v1spia---" relation="OBJ_CO" head="49" />
+    <word id="36" glaux_id="102477589" form="λόγον" lemma="λόγος" postag="n-s---ma-" relation="OBJ" head="35" />
+    <word id="37" glaux_id="102477590" form="αὐτῶν" lemma="αὐτός" postag="p-p---mg-" relation="ATR" head="36" />
+    <word id="38" glaux_id="102477591" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="39" glaux_id="102477592" form="οὔ" lemma="οὐ" postag="d--------" relation="AuxZ" head="45" />
+    <word id="40" glaux_id="102477593" form="-τε" lemma="τε" postag="b--------" relation="AuxY" head="49" />
+    <word id="41" glaux_id="102477594" form="ἀρχὴν" lemma="ἀρχή" postag="n-s---fa-" relation="OBJ" head="42" />
+    <word id="42" glaux_id="102477595" form="ἄρξας" lemma="ἄρχω" postag="v-sapamn-" relation="ADV" head="45" />
+    <word id="43" glaux_id="102477596" form="οὐδεμίαν" lemma="οὐδείς" postag="p-s---fa-" relation="ATR" head="41" />
+    <word id="44" glaux_id="102477597" form="εὐθύνας" lemma="εὔθυνα" postag="n-p---fa-" relation="OBJ" head="45" />
+    <word id="45" glaux_id="102477598" form="ὑπέχω" lemma="ὑπέχω" postag="v1spia---" relation="OBJ_CO" head="49" />
+    <word id="46" glaux_id="102477599" form="νῦν" lemma="νῦν" postag="d--------" relation="ADV" head="45" />
+    <word id="47" glaux_id="102477600" form="αὐτῆς" lemma="αὐτός" postag="p-s---fg-" relation="ATR" head="44" />
+    <word id="48" glaux_id="102477601" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="49" glaux_id="102477602" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="COORD" head="28" />
+    <word id="50" glaux_id="102477603" form="περὶ" lemma="περί" postag="r--------" relation="AuxP" head="53" />
+    <word id="51" glaux_id="102477604" form="ὀβολοῦ" lemma="ὀβολός" postag="n-s---mg-" relation="ADV" head="50" />
+    <word id="52" glaux_id="102477605" form="μόνον" lemma="μόνος" postag="d--------" relation="ADV" head="51" />
+    <word id="53" glaux_id="102477606" form="ποιοῦμαι" lemma="ποιέω" postag="v1spim---" relation="OBJ_CO" head="49" />
+    <word id="54" glaux_id="102477607" form="τοὺς" lemma="ὁ" postag="l-p---ma-" relation="ATR" head="55" />
+    <word id="55" glaux_id="102477608" form="λόγους" lemma="λόγος" postag="n-p---ma-" relation="OBJ" head="53" />
+    <word id="56" glaux_id="102477609" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+  <sentence id="149939" document_id="347">
+    <word id="1" glaux_id="102477610" form="καὶ" lemma="καί" postag="b--------" relation="AuxY" head="20" />
+    <word id="2" glaux_id="102477611" form="οὕτως" lemma="οὕτως" postag="d--------" relation="ADV" head="7" />
+    <word id="3" glaux_id="102477612" form="ὑμεῖς" lemma="σύ" postag="p2p---cn-" relation="SBJ" head="7" />
+    <word id="4" glaux_id="102477613" form="μὲν" lemma="μέν" postag="g--------" relation="AuxY" head="20" />
+    <word id="5" glaux_id="102477614" form="τὰ" lemma="ὁ" postag="l-p---na-" relation="ATR" head="6" />
+    <word id="6" glaux_id="102477615" form="δίκαια" lemma="δίκαιος" postag="a-p---na-" relation="OBJ" head="7" />
+    <word id="7" glaux_id="102477616" form="γνώσεσθε" lemma="γιγνώσκω" postag="v2pfim---" relation="PRED_CO" head="20" />
+    <word id="8" glaux_id="102477617" form="πάντες" lemma="πᾶς" postag="a-p---mn-" relation="ATR" head="3" />
+    <word id="9" glaux_id="102477618" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="10" glaux_id="102477619" form="ἐγὼ" lemma="ἐγώ" postag="p1s---cn-" relation="SBJ" head="15" />
+    <word id="11" glaux_id="102477620" form="δὲ" lemma="δέ" postag="b--------" relation="AuxY" head="20" />
+    <word id="12" glaux_id="102477621" form="τούτων" lemma="οὗτος" postag="p-p---ng-" relation="OBJ" head="14" />
+    <word id="13" glaux_id="102477622" form="ὑμῖν" lemma="σύ" postag="p2p---cd-" relation="OBJ" head="15" />
+    <word id="14" glaux_id="102477623" form="τυχὼν" lemma="τυγχάνω" postag="v-sapamn-" relation="ADV" head="15" />
+    <word id="15" glaux_id="102477624" form="ἕξω" lemma="ἔχω" postag="v1sfia---" relation="PRED_CO" head="20" />
+    <word id="16" glaux_id="102477625" form="τὴν" lemma="ὁ" postag="l-s---fa-" relation="ATR" head="17" />
+    <word id="17" glaux_id="102477626" form="χάριν" lemma="χάρις" postag="n-s---fa-" relation="OBJ" head="15" />
+    <word id="18" glaux_id="102477627" form="," lemma="," postag="u--------" relation="AuxX" head="0" />
+    <word id="19" glaux_id="102477628" form="οὗτος" lemma="οὗτος" postag="p-s---mn-" relation="PNOM" head="23" />
+    <word id="20" glaux_id="102477629" form="δὲ" lemma="δέ" postag="b--------" relation="COORD" head="0" />
+    <word id="21" glaux_id="102477630" form="τοῦ" lemma="ὁ" postag="l-s---ng-" relation="ATR" head="22" />
+    <word id="22" glaux_id="102477631" form="λοιποῦ" lemma="λοιπός" postag="a-s---ng-" relation="ADV" head="23" />
+    <word id="23" glaux_id="102477632" form="μαθήσεται" lemma="μανθάνω" postag="v3sfim---" relation="PRED_CO" head="20" />
+    <word id="24" glaux_id="102477633" form="μὴ" lemma="μή" postag="d--------" relation="AuxZ" head="27" />
+    <word id="25" glaux_id="102477634" form="τοῖς" lemma="ὁ" postag="l-p---md-" relation="ATR" head="26" />
+    <word id="26" glaux_id="102477635" form="ἀσθενεστέροις" lemma="ἀσθενής" postag="a-p---mdc" relation="OBJ" head="27" />
+    <word id="27" glaux_id="102477636" form="ἐπιβουλεύειν" lemma="ἐπιβουλεύω" postag="v--pna---" relation="OBJ_CO" head="28" />
+    <word id="28" glaux_id="102477637" form="ἀλλὰ" lemma="ἀλλά" postag="b--------" relation="COORD" head="23" />
+    <word id="29" glaux_id="102477638" form="τῶν" lemma="ὁ" postag="l-p---mg-" relation="ATR" head="30" />
+    <word id="30" glaux_id="102477639" form="ὁμοίων" lemma="ὅμοιος" postag="a-p---mg-" relation="OBJ" head="32" />
+    <word id="31" glaux_id="102477640" form="αὐτῷ" lemma="αὐτός" postag="p-s---md-" relation="ADV" head="30" />
+    <word id="32" glaux_id="102477641" form="περιγίγνεσθαι" lemma="περιγίγνομαι" postag="v--pnm---" relation="OBJ_CO" head="28" />
+    <word id="33" glaux_id="102477642" form="." lemma="." postag="u--------" relation="AuxK" head="0" />
+  </sentence>
+</treebank>
