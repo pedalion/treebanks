@@ -1,6 +1,6 @@
 # Ancient Greek treebanks
 
-This repository contains Ancient Greek treebank data developed according to the guidelines of the Perseus Dependency Treebanks.
+This repository contains Pedalion's Ancient Greek treebank data developed according to the guidelines of the Perseus Dependency Treebanks.
 
 The repository is organized into two main parts:
 
