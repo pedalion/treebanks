@@ -17,11 +17,9 @@ The literary texts listed below form part of GLAUx. The list is based on documen
 
 Unless otherwise indicated, the texts were automatically parsed by Alek Keersmaekers and reviewed by Toon Van Hal and Alek Keersmaekers. The table lists the annotators for each work.
 
-For Isocrates, *Ad Philippum*, Toon Van Hal is listed as annotator, and Alek Keersmaekers as responsible for automatic prediction and review. For Pseudo-Lucianus, *Asinus*, Alek Keersmaekers is listed as responsible for automatic prediction, annotation, and review, and Toon Van Hal for review. For Zosimus, *Περὶ τοῦ θείου ὕδατος*, the metadata lists only the annotators.
-
 ### Works
 
-The table is ordered alphabetically by author. Works without an author name are ordered by title. The document IDs and Trismegistos (TM) author/work IDs reproduce the document metadata. A dash indicates that no TM author/work ID was supplied.
+The table is ordered alphabetically by author. Works without an author name are ordered by title. The document IDs and Trismegistos (TM) author/work IDs reproduce the document metadata. 
 
 | Author and work | Category | Annotator(s) | Document ID | TM author/work |
 |---|---|---|---|---|
@@ -136,7 +134,7 @@ Since January 2019, this work has also been partly funded through an FWO researc
 
 The treebank data are made available under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The underlying source texts may have different licenses.
 
-Please reach out with any further questions.
+Please reach out if you have any further questions.
 
 ## Contact
 
